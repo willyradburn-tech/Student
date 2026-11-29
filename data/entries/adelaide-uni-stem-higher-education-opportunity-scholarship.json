@@ -34,7 +34,7 @@
     "label": "Adelaide University: STEM Higher Education Opportunity Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -69,6 +69,12 @@
     {
       "claim": "Enrolment",
       "quote": "Be enrolled full-time or part-time",
+      "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-stem-higher-education-opportunity-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "$3‚000 per year for the duration of the program.",
       "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-stem-higher-education-opportunity-scholarship/",
       "page_date": null
     }

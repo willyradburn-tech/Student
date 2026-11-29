@@ -25,12 +25,20 @@
     "We couldn't confirm the Australian price, so none is shown."
   ],
   "cadence": "high",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "review": "approved",
   "status": "verified",
   "source": {
     "url": "https://support.google.com/youtube/answer/9158808?hl=en-AU",
     "label": "YouTube Help: student memberships"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Be enrolled as a student at a higher education institution in a location where YouTube student memberships are offered.",
+      "url": "https://support.google.com/youtube/answer/9158808?hl=en-AU",
+      "page_date": null
+    }
+  ]
 }

@@ -22,12 +22,20 @@
   ],
   "cadence": "high",
   "cap": "maybe",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "review": "approved",
   "status": "verified",
   "source": {
     "url": "https://www.hp.com/au-en/shop/student/about-the-program",
     "label": "HP: Student Store"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Sign in to enjoy affordable and secure tech offers for students and educators.",
+      "url": "https://www.hp.com/au-en/shop/student/about-the-program",
+      "page_date": null
+    }
+  ]
 }

@@ -31,7 +31,7 @@
     "label": "Adelaide University: Whyalla Student Support Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -65,10 +65,16 @@
       "quote": "100% online, undergraduate or postgraduate coursework program",
       "url": "https://adelaide.edu.au/study/scholarships/dom/whyalla-student-support-grant/",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "The value of the Grant is $3,000 payable in one-lump sum direct to the student",
+      "url": "https://adelaide.edu.au/study/scholarships/dom/whyalla-student-support-grant/",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-25",
+  "closes": "2026-11-30",
   "institution": "adelaide",
   "states": [
     "sa"

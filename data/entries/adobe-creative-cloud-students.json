@@ -34,7 +34,7 @@
     "Adobe may ask for proof after purchase. Outside North America you have six days to send it.",
     "After you graduate, education pricing continues for one year."
   ],
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -55,7 +55,8 @@
     }
   ],
   "open_questions": [
-    "Whether the first-year price is limited to first-time members isn't stated on the pages checked."
+    "Whether the first-year price is limited to first-time members isn't stated on the pages checked.",
+    "2026-11-29 changed: First-year price now shown as A$19.99/mo (Cyber Monday promo ending 6 Dec; regular A$113.49/mo), not A$23.99; A$63.99/mo thereafter unchanged. Page says: \"Pay A$19.99/mo incl. GST (A$239.88/yr) for the first year and A$63.99/mo incl. GST (A$767.88/yr) thereafter. Ends 6 Dec.\""
   ],
   "openToAll": true
 }

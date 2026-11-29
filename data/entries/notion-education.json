@@ -22,12 +22,20 @@
     "You must re-verify once a year with your uni email, or your workspace drops to the Free Plan."
   ],
   "status": "verified",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "source": {
     "url": "https://www.notion.com/help/notion-for-education",
     "label": "Notion: Notion for education"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Individual students and teachers at accredited colleges and universities can upgrade to the Education Plan for free at any time.",
+      "url": "https://www.notion.com/help/notion-for-education",
+      "page_date": null
+    }
+  ]
 }

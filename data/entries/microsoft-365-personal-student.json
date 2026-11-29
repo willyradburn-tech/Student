@@ -37,12 +37,20 @@
     "Check whether your uni already gives you Office for free before you pay."
   ],
   "cadence": "high",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "review": "approved",
   "status": "verified",
   "source": {
     "url": "https://www.microsoft.com/en-au/microsoft-365/college-student-pricing",
     "label": "Microsoft: student pricing for Microsoft 365"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Students save 50% on Microsoft 365 Personal",
+      "url": "https://www.microsoft.com/en-au/microsoft-365/college-student-pricing",
+      "page_date": null
+    }
+  ]
 }

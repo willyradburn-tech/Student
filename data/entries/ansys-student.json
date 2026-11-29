@@ -24,7 +24,7 @@
     "label": "Ansys: Free Student Software Downloads"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -37,6 +37,12 @@
     {
       "claim": "Free download worldwide",
       "quote": "can be downloaded at no cost by students across the globe",
+      "url": "https://ansys.synopsys.com/academic/students",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "providing free simulation engineering software licenses to students at all levels.",
       "url": "https://ansys.synopsys.com/academic/students",
       "page_date": null
     }

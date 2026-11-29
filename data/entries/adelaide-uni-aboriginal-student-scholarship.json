@@ -31,7 +31,7 @@
     "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-aboriginal-student-scholarship/",
     "label": "Adelaide University: Aboriginal Student Scholarship"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -79,5 +79,8 @@
   "institution": "adelaide",
   "states": [
     "sa"
+  ],
+  "open_questions": [
+    "2026-11-29 changed: Page no longer states a $36,000 total (stipend up to $6,000/yr for up to 4 years plus $500 Starter Pack); scholarship renamed Aboriginal and Torres Strait Islander Scholarship; applications closed 23 Aug 2026. Page says: \"Recipients will receive an annual stipend of up to $6,000 per annum for up to 4 years of full time study or part-time equivalent.\""
   ]
 }

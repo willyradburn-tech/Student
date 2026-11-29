@@ -31,7 +31,7 @@
     "label": "Adelaide University: Adelaide University Online Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -65,6 +65,12 @@
     {
       "claim": "Dates",
       "quote": "Sunday 23 August 2026",
+      "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-online-grant/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Recipients will receive a one-off payment of $1,500.",
       "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-online-grant/",
       "page_date": null
     }

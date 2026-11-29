@@ -22,7 +22,7 @@
     "When the credit runs out, Microsoft asks you to move to pay-as-you-go. If you don't, your subscription is disabled."
   ],
   "status": "verified",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -46,5 +46,13 @@
   "source": {
     "url": "https://azure.microsoft.com/en-au/free/students",
     "label": "Microsoft: Azure for Students"
-  }
+  },
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "USD$100 credit to use on Azure services within 12 months",
+      "url": "https://azure.microsoft.com/en-au/free/students",
+      "page_date": null
+    }
+  ]
 }

@@ -20,12 +20,20 @@
   ],
   "cadence": "high",
   "cap": "maybe",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "review": "approved",
   "status": "verified",
   "source": {
     "url": "https://www.lenovo.com/au/en/lenovo-edu/student/benefits/",
     "label": "Lenovo: education store benefits"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Enjoy exclusive pricing & earn 3% rewards at Lenovo Education.",
+      "url": "https://www.lenovo.com/au/en/lenovo-edu/student/benefits/",
+      "page_date": null
+    }
+  ]
 }

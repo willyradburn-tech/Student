@@ -30,7 +30,7 @@
     "url": "https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant",
     "label": "Adelaide University: Susan Seymour Student Grant"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -82,5 +82,8 @@
   "institution": "adelaide",
   "states": [
     "sa"
+  ],
+  "open_questions": [
+    "2026-11-29 gone: Page 404s on adelaide.edu.au. Page says: \"Page not found ERROR 404\""
   ]
 }

@@ -27,7 +27,7 @@
     "label": "Ableton: Education"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -50,6 +50,12 @@
     {
       "claim": "Eligibility",
       "quote": "a student who is 18 or over and enrolled in full-time education, up to advanced degree programs.",
+      "url": "https://www.ableton.com/en/shop/education/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "you can save 50% on Live Intro, Standard or Suite.",
       "url": "https://www.ableton.com/en/shop/education/",
       "page_date": null
     }

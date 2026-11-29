@@ -27,12 +27,21 @@
     "The current offer ends on 30 October 2026."
   ],
   "cadence": "high",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "review": "approved",
   "status": "verified",
   "source": {
     "url": "https://www.dell.com/en-au/lp/students",
     "label": "Dell: student discounts"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "15% discount on selected Dell Laptops, XPS Laptops, Alienware Laptops & Desktops, Dell Desktops. Ends 31 January 2027.",
+      "url": "https://www.dell.com/en-au/lp/students",
+      "page_date": null
+    }
+  ],
+  "closes": "2027-01-31"
 }

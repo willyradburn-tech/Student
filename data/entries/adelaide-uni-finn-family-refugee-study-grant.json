@@ -31,7 +31,7 @@
     "label": "Adelaide University: Finn Family Refugee Study Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -56,6 +56,12 @@
     {
       "claim": "Eligibility",
       "quote": "commencing study with Adelaide University for the first time.",
+      "url": "https://adelaide.edu.au/study/scholarships/dom/finn-family-refugee-study-grant/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Value: $1,500",
       "url": "https://adelaide.edu.au/study/scholarships/dom/finn-family-refugee-study-grant/",
       "page_date": null
     }

@@ -23,12 +23,20 @@
     "Can't be shared with a Family Sharing group."
   ],
   "status": "verified",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "source": {
     "url": "https://www.apple.com/au/apple-music/",
     "label": "Apple: Apple Music"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Extra savings at just A$7.99 per month, first month free for new subscribers.",
+      "url": "https://www.apple.com/au/apple-music/",
+      "page_date": null
+    }
+  ]
 }

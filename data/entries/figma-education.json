@@ -24,12 +24,20 @@
     "Figma's page doesn't say how long the free access lasts before you need to re-verify."
   ],
   "status": "verified",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "source": {
     "url": "https://www.figma.com/education/",
     "label": "Figma: Education"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Verified students and educators get free access to Figma.",
+      "url": "https://www.figma.com/education/",
+      "page_date": null
+    }
+  ]
 }

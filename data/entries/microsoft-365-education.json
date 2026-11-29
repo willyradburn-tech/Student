@@ -34,12 +34,20 @@
     "If the plan ends you can still view your files but not edit them."
   ],
   "status": "verified",
-  "verified": "2026-10-13",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "source": {
     "url": "https://www.microsoft.com/en-au/education/products/office",
     "label": "Microsoft: Office 365 Education"
   },
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Educators and students with an eligible education email address can get Office 365 A1 for free.",
+      "url": "https://www.microsoft.com/en-au/education/products/office",
+      "page_date": null
+    }
+  ]
 }

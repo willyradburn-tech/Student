@@ -31,7 +31,7 @@
     "label": "Adelaide University: Whyalla City Council Student Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -62,6 +62,12 @@
     {
       "claim": "How to apply",
       "quote": "myScholarships.",
+      "url": "https://adelaide.edu.au/study/scholarships/dom/whyalla-city-council-student-grant/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "Value: $2,500",
       "url": "https://adelaide.edu.au/study/scholarships/dom/whyalla-city-council-student-grant/",
       "page_date": null
     }

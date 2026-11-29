@@ -92,3 +92,13 @@ Needs a person:
 - nvivo-student-licence (gone): Lumivero page returned 404 (page not found). https://lumivero.com/?p=44184
 - rhino-education-licence (changed): Education price is still US$195 but now for Rhino 9 (entry says Rhino 8). https://www.rhino3d.com/sales/pacific/Australia/QLD
 - uqu-disability-bursary (changed): Page says applications are open and close Friday 21 November (no year, likely stale; 21 Nov 2026 is a Saturday). Page last modified 2026-11-16. Needs a person to check. https://uqu.com.au/student-advocacy-and-support
+
+## 2026-11-29
+25 checked: 14 confirmed, 5 closed, 3 changed, 3 gone, 0 blocked.
+Needs a person:
+- spotify-premium-student (changed): Page confirms $7.99/month and up to 4 years, but no longer mentions a free first month; Premium Individual now $15.99/month after graduation. https://www.spotify.com/au/student/
+- student-start-up-loan (gone): Page 404s (Services Australia news item removed). https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-aboriginal-student-scholarship (changed): Page no longer states a $36,000 total (stipend up to $6,000/yr for up to 4 years plus $500 Starter Pack); scholarship renamed Aboriginal and Torres Strait Islander Scholarship; applications closed 23 Aug 2026. https://adelaide.edu.au/study/scholarships/dom/adelaide-university-aboriginal-student-scholarship/
+- adelaide-uni-refugee-student-grant (gone): Page 404s on adelaide.edu.au. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Page 404s on adelaide.edu.au. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- adobe-creative-cloud-students (changed): First-year price now shown as A$19.99/mo (Cyber Monday promo ending 6 Dec; regular A$113.49/mo), not A$23.99; A$63.99/mo thereafter unchanged. https://www.adobe.com/au/creativecloud/buy/students.html

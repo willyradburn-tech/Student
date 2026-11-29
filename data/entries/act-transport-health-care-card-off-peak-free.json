@@ -31,7 +31,7 @@
     "label": "Transport Canberra: Concessions"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-11-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -79,6 +79,12 @@
     {
       "claim": "Weekends",
       "quote": "Travel is free all day on weekends and public holidays.",
+      "url": "https://www.transport.act.gov.au/tickets-and-myway/concessions",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-11-29",
+      "quote": "The following card holders travel for free on weekdays from 9:00 am to 4:30 pm and after 6:00 pm (off-peak). Travel is free all day on weekends and public holidays.",
       "url": "https://www.transport.act.gov.au/tickets-and-myway/concessions",
       "page_date": null
     }
