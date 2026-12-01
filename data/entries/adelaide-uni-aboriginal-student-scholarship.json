@@ -32,7 +32,7 @@
     "label": "Adelaide University: Aboriginal Student Scholarship"
   },
   "status": "rechecking",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -70,6 +70,12 @@
     {
       "claim": "Eligibility",
       "quote": "An Australian Citizen of Aboriginal and Torres Strait Islander descent",
+      "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-aboriginal-student-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "Applications close | Sunday 23 August 2026",
       "url": "https://adelaide.edu.au/study/scholarships/dom/adelaide-university-aboriginal-student-scholarship/",
       "page_date": null
     }

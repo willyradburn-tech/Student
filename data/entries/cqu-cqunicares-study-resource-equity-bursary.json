@@ -30,7 +30,7 @@
     "label": "CQUniversity: CQUniCares Study Resource Equity Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -61,6 +61,12 @@
     {
       "claim": "Open until funds run out",
       "quote": "Bursaries are subject to funding availability. Applications will remain open until funding is exhausted.",
+      "url": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1264475/cqunicares-study-resource-equity-bursary",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "Be a First Nations student enrolled in an undergraduate or postgraduate course^ with CQUniversity.",
       "url": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1264475/cqunicares-study-resource-equity-bursary",
       "page_date": null
     }

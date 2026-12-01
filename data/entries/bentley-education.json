@@ -24,13 +24,19 @@
     "label": "Bentley Education"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "evidence": [
     {
       "claim": "Free access for students",
       "quote": "Bentley Education gives students and educators free access to industry-leading civil engineering",
+      "url": "https://education.bentley.com/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "Bentley Education gives students and educators free access to industry-leading civil engineering, CAD, and infrastructure software",
       "url": "https://education.bentley.com/",
       "page_date": null
     }

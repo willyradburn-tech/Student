@@ -84,6 +84,7 @@
     "sa"
   ],
   "open_questions": [
-    "2026-11-29 gone: Page 404s on adelaide.edu.au. Page says: \"Page not found ERROR 404\""
+    "2026-11-29 gone: Page 404s on adelaide.edu.au. Page says: \"Page not found ERROR 404\"",
+    "2026-12-01 gone: Page returns 404. Page says: \"Sorry, we can't find that page.\""
   ]
 }

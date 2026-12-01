@@ -20,12 +20,18 @@
     "label": "Codecademy: Student Center"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "evidence": [
     {
       "claim": "35% off",
+      "quote": "eligible students get complete access to our interactive curriculum for over 35% off the regular price",
+      "url": "https://www.codecademy.com/student-center",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
       "quote": "eligible students get complete access to our interactive curriculum for over 35% off the regular price",
       "url": "https://www.codecademy.com/student-center",
       "page_date": null

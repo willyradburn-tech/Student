@@ -102,3 +102,14 @@ Needs a person:
 - adelaide-uni-refugee-student-grant (gone): Page 404s on adelaide.edu.au. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
 - adelaide-uni-susan-seymour-student-grant (gone): Page 404s on adelaide.edu.au. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
 - adobe-creative-cloud-students (changed): First-year price now shown as A$19.99/mo (Cyber Monday promo ending 6 Dec; regular A$113.49/mo), not A$23.99; A$63.99/mo thereafter unchanged. https://www.adobe.com/au/creativecloud/buy/students.html
+
+## 2026-12-01
+25 checked: 14 confirmed, 4 closed, 3 changed, 4 gone, 0 blocked.
+Needs a person:
+- spotify-premium-student (changed): Page states $7.99/month but no longer mentions a free first month. https://www.spotify.com/au/student/
+- student-start-up-loan (gone): Page returns 404 / 'We can't find this news item'. https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Page returns 404. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Page returns 404. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- adobe-creative-cloud-students (changed): First-year price now A$19.99/mo (Cyber Monday promo, ends 6 Dec), not A$23.99; A$63.99/mo thereafter unchanged. https://www.adobe.com/au/creativecloud/buy/students.html
+- belvoir-student-saver (gone): Page returns 404. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- cathay-pacific-student-fares (changed): Discount unchanged (up to 10%), but page now gives promotion code CXSTUDENT, not AUSTUDENT. https://flights.cathaypacific.com/en_AU/offers/student-flights.html

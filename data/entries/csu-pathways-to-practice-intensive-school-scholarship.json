@@ -29,7 +29,7 @@
     "label": "Charles Sturt University: Pathways to Practice - Intensive School Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -57,10 +57,16 @@
       "quote": "Undertaking a subject that includes a compulsory intensive school, with confirmed dates and details.",
       "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/pathways-to-practice-intensive-school-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "You will receive $80 per day of attendance at your compulsory intensive school.",
+      "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/pathways-to-practice-intensive-school-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "closed",
+  "closes": "2026-12-07",
   "institution": "csu",
   "states": [
     "nsw"

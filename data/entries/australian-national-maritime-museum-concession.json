@@ -23,7 +23,7 @@
     "label": "Australian National Maritime Museum: Tickets"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -42,6 +42,12 @@
     },
     {
       "claim": "Membership for full-time students",
+      "quote": "Concession (full time student or adult over 60 or pensioner or unemployed): $85.00",
+      "url": "https://www.sea.museum/visit/tickets",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
       "quote": "Concession (full time student or adult over 60 or pensioner or unemployed): $85.00",
       "url": "https://www.sea.museum/visit/tickets",
       "page_date": null

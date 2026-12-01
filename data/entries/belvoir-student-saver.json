@@ -27,7 +27,7 @@
     "url": "https://belvoir.com.au/visiting-belvoir/ticket-prices/",
     "label": "Belvoir: Ticket Prices"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -60,5 +60,8 @@
   ],
   "states": [
     "nsw"
+  ],
+  "open_questions": [
+    "2026-12-01 gone: Page returns 404. Page says: \"Unfortunately, the requested page does not exist.\""
   ]
 }

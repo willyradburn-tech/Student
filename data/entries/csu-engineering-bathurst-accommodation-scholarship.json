@@ -28,7 +28,7 @@
     "label": "Charles Sturt University: Engineering Bathurst Campus Accommodation Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -68,6 +68,12 @@
     },
     {
       "claim": "Closing date",
+      "quote": "Applications are OPEN for 2026 and will close at 11:59pm 18 Dec 2026",
+      "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/bachelor-of-engineering-honours-bathurst-campus-accommodation-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
       "quote": "Applications are OPEN for 2026 and will close at 11:59pm 18 Dec 2026",
       "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/bachelor-of-engineering-honours-bathurst-campus-accommodation-scholarship",
       "page_date": null

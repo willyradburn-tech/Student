@@ -30,7 +30,7 @@
     "label": "Charles Sturt University: Transgrid Engineering Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -80,10 +80,16 @@
       "quote": "Please note: You are able to apply for this scholarship prior to receiving an offer to study.",
       "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/transgrid-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "The Transgrid Engineering Scholarship was fully allocated on 11:59pm 20 Nov 2026",
+      "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/transgrid-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-11-20",
+  "closes": "closed",
   "institution": "csu",
   "states": [
     "nsw"

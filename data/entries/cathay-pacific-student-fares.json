@@ -28,7 +28,7 @@
     "url": "https://flights.cathaypacific.com/en_AU/offers/student-flights.html",
     "label": "Cathay Pacific Australia: Student fares"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -46,5 +46,8 @@
       "page_date": null
     }
   ],
-  "openToAll": true
+  "openToAll": true,
+  "open_questions": [
+    "2026-12-01 changed: Discount unchanged (up to 10%), but page now gives promotion code CXSTUDENT, not AUSTUDENT. Page says: \"Enjoy up to 10% off Economy, Premium Economy and Business class fares*. Simply apply the promotion code CXSTUDENT to your flight.\""
+  ]
 }

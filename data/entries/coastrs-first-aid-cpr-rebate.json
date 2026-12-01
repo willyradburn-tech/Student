@@ -30,7 +30,7 @@
     "label": "CoastRs: First Aid and CPR"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -61,6 +61,12 @@
     {
       "claim": "Limit",
       "quote": "One (1) rebate payment per CoastRs member, per year.",
+      "url": "https://coastrs.com.au/first-aid-and-cpr/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "Students who complete a First Aid or CPR-only course can request a rebate of $50 for full First Aid courses OR $30 for CPR-only courses.",
       "url": "https://coastrs.com.au/first-aid-and-cpr/",
       "page_date": null
     }

@@ -31,7 +31,7 @@
     "label": "Charles Sturt University: Student Emergency Equity Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -70,6 +70,12 @@
     {
       "claim": "Closing date",
       "quote": "11:59pm 10 Dec 2026.",
+      "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/eeg",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "The amount is determined by the Scholarships and Financial Support team through the assessment process.",
       "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/eeg",
       "page_date": null
     }

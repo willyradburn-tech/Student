@@ -32,7 +32,7 @@
     "label": "Curtin University: Peter Bradford Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -62,6 +62,12 @@
     {
       "claim": "Value",
       "quote": "A one-off cash payment of $2,500.",
+      "url": "https://scholarships.curtin.edu.au/Scholarship/?id=7755",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "2026 - Semester 1 - Peter Bradford Scholarship Status: Closed",
       "url": "https://scholarships.curtin.edu.au/Scholarship/?id=7755",
       "page_date": null
     }

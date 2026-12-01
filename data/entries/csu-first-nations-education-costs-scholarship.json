@@ -30,7 +30,7 @@
     "label": "Charles Sturt University: First Nations Education Costs Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -74,10 +74,16 @@
       "quote": "Session 2 applications will only remain open until funds are exhausted.",
       "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/indigenous-education-costs",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "The First Nations Education Costs Scholarship was fully allocated on 11:59pm 16 Oct 2026",
+      "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/indigenous-education-costs",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-16",
+  "closes": "closed",
   "institution": "csu",
   "states": [
     "nsw"

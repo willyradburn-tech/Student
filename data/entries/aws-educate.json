@@ -40,7 +40,7 @@
     "label": "AWS: AWS Educate"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -55,5 +55,13 @@
         "other"
       ]
     }
-  }
+  },
+  "evidence": [
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "AWS Educate is open to any individual, regardless of where they are in their education, technical experience, or career journey.",
+      "url": "https://aws.amazon.com/education/awseducate/",
+      "page_date": null
+    }
+  ]
 }

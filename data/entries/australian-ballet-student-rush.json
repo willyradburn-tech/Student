@@ -27,7 +27,7 @@
     "label": "The Australian Ballet: Ballet at a great price"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -48,6 +48,12 @@
     {
       "claim": "Timing",
       "quote": "Subject to availability, Student Rush tickets are available one hour prior to the performance",
+      "url": "https://australianballet.com.au/ticketing/ballet-at-a-great-price",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "Full-time tertiary students with a valid student ID can access Student Rush Tickets priced between $39-$42.",
       "url": "https://australianballet.com.au/ticketing/ballet-at-a-great-price",
       "page_date": null
     }

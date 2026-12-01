@@ -28,7 +28,7 @@
     "Some add-ons need other subscriptions. For example, cloud worksharing needs Revit or Civil 3D plus Forma."
   ],
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -60,5 +60,13 @@
   ],
   "open_questions": [
     "The minimum age is in a linked PDF that wasn't checked."
+  ],
+  "evidence": [
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "The education plan gives eligible students and educators free, one-year, single-user access to Autodesk software for educational purposes.",
+      "url": "https://www.autodesk.com/education/edu-software/overview",
+      "page_date": null
+    }
   ]
 }

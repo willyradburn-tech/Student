@@ -30,7 +30,7 @@
     "label": "Charles Sturt University: Pathways to Practice - Placement Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-01",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -64,10 +64,16 @@
       "quote": "The current round of applications close on: 11:59pm 7 Dec 2026",
       "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/pathways-to-practice-placement-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-01",
+      "quote": "You will receive $338.60 per week of attendance at your compulsory work integrated learning. To a maximum value of $2,708.80",
+      "url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/equity/pathways-to-practice-placement-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-12-07",
+  "closes": "2026-12-06",
   "institution": "csu",
   "states": [
     "nsw"
