@@ -22,7 +22,7 @@
     "label": "Fine Software: Free Student License"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -48,6 +48,12 @@
     {
       "claim": "Eligibility",
       "quote": "Available to all enrolled engineering students.",
+      "url": "https://www.finesoftware.eu/geotechnical-software/student-license/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Valid for 12 months (renewable)",
       "url": "https://www.finesoftware.eu/geotechnical-software/student-license/",
       "page_date": null
     }

@@ -22,7 +22,7 @@
     "url": "https://www.graphisoft.com/education/",
     "label": "Graphisoft: Education"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -40,5 +40,8 @@
       "page_date": null
     }
   ],
-  "openToAll": true
+  "openToAll": true,
+  "open_questions": [
+    "2026-12-03 changed: Page redirects to /en-us/education/ and returned only a banner on two fetches, so the offer could not be read. Check by hand."
+  ]
 }

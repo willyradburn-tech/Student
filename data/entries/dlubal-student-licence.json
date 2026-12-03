@@ -23,7 +23,7 @@
     "label": "Dlubal: Request or renew free student license"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -36,6 +36,12 @@
   "evidence": [
     {
       "claim": "Full version",
+      "quote": "The student license is a full version without any restrictions.",
+      "url": "https://www.dlubal.com/en/education/free-structural-analysis-software-for-students/request-or-renew-free-student-license",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
       "quote": "The student license is a full version without any restrictions.",
       "url": "https://www.dlubal.com/en/education/free-structural-analysis-software-for-students/request-or-renew-free-student-license",
       "page_date": null

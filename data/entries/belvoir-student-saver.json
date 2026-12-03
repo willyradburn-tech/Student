@@ -62,6 +62,7 @@
     "nsw"
   ],
   "open_questions": [
-    "2026-12-01 gone: Page returns 404. Page says: \"Unfortunately, the requested page does not exist.\""
+    "2026-12-01 gone: Page returns 404. Page says: \"Unfortunately, the requested page does not exist.\"",
+    "2026-12-03 gone: Ticket prices page returned 404 twice. Page says: \"Unfortunately, the requested page does not exist.\""
   ]
 }

@@ -33,7 +33,7 @@
     "label": "Deakin: Student Support Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -80,6 +80,12 @@
     {
       "claim": "Opening date",
       "quote": "Applications open 14 September 2026.",
+      "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-student-support-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Applications for bachelor degree close 5pm Wednesday 16 December 2026.",
       "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-student-support-scholarship",
       "page_date": null
     }

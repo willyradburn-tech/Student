@@ -29,7 +29,7 @@
     "label": "Griffith University: Adam Scott Foundation Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -55,11 +55,18 @@
       "quote": "This scholarship is for payment of 100% of the student contribution charges (CSP/HECS).",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/adam-scott-foundation-business-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "This scholarship is for payment of 100% of the student contribution charges (CSP/HECS).",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/adam-scott-foundation-business-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-01-26"
 }

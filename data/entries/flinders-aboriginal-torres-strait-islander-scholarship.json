@@ -30,7 +30,7 @@
     "label": "Flinders University: Aboriginal and Torres Strait Islander Student Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -70,10 +70,16 @@
       "quote": "be in receipt of means-tested government payments or be able to demonstrate financial hardship.",
       "url": "https://www.flinders.edu.au/scholarships/aboriginal_and_torres_strait_islander_student_scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Each scholarship will be valued at $6,000 per year for up to four years.",
+      "url": "https://www.flinders.edu.au/scholarships/aboriginal_and_torres_strait_islander_student_scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "closed",
+  "closes": "2027-03-15",
   "institution": "flinders",
   "states": [
     "sa"

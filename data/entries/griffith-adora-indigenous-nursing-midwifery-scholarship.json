@@ -30,7 +30,7 @@
     "label": "Griffith University: Adora Indigenous Nursing and Midwifery Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -67,11 +67,18 @@
       "quote": "be enrolled in the Bachelor of Nursing or Bachelor of Midwifery program at Griffith University in year one, two or three",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/adora-indigenous-nursing-and-midwifery-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Maximum value is $15,000.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/adora-indigenous-nursing-and-midwifery-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-03-22"
 }

@@ -34,7 +34,7 @@
     "label": "Flinders University: The Peter Torjul Interstate Student Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -75,10 +75,16 @@
       "quote": "permanent residential address in any Australian state or territory",
       "url": "https://www.flinders.edu.au/scholarships/the-peter-torjul-interstate-student-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "The scholarship is valued at $10,000 per annum for up to four years.",
+      "url": "https://www.flinders.edu.au/scholarships/the-peter-torjul-interstate-student-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "closed",
+  "closes": "2027-03-15",
   "institution": "flinders",
   "states": [
     "sa"

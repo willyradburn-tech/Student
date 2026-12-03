@@ -113,3 +113,16 @@ Needs a person:
 - adobe-creative-cloud-students (changed): First-year price now A$19.99/mo (Cyber Monday promo, ends 6 Dec), not A$23.99; A$63.99/mo thereafter unchanged. https://www.adobe.com/au/creativecloud/buy/students.html
 - belvoir-student-saver (gone): Page returns 404. https://belvoir.com.au/visiting-belvoir/ticket-prices/
 - cathay-pacific-student-fares (changed): Discount unchanged (up to 10%), but page now gives promotion code CXSTUDENT, not AUSTUDENT. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
+
+## 2026-12-03
+25 checked: 16 confirmed, 0 closed, 5 changed, 4 gone, 0 blocked.
+Needs a person:
+- spotify-premium-student (changed): $7.99/month and eligibility still stated, but the fetched text did not show the free first month. https://www.spotify.com/au/student/
+- student-start-up-loan (gone): Services Australia news page returned 404 twice. https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Redirects to adelaide.edu.au and returned 404 twice. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Redirects to adelaide.edu.au and returned 404 twice. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- adobe-creative-cloud-students (changed): Cyber Monday price of A$19.99 first year (listed A$23.99), ends 6 Dec. Recheck after that date. https://www.adobe.com/au/creativecloud/buy/students.html
+- belvoir-student-saver (gone): Ticket prices page returned 404 twice. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- cathay-pacific-student-fares (changed): Promo code on page is CXSTUDENT; the entry says AUSTUDENT. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
+- github-student-pack (changed): Benefits still listed, but the fetched page did not show the age 13+ / degree or diploma eligibility. https://education.github.com/pack
+- graphisoft-archicad-education (changed): Page redirects to /en-us/education/ and returned only a banner on two fetches, so the offer could not be read. Check by hand. https://www.graphisoft.com/education/

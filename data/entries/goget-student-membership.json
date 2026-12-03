@@ -30,7 +30,7 @@
     "label": "GoGet: Students"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -50,6 +50,12 @@
     {
       "claim": "Annual fee",
       "quote": "$35 a year",
+      "url": "https://www.goget.com.au/students/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Includes: Annual membership $35",
       "url": "https://www.goget.com.au/students/",
       "page_date": null
     }

@@ -31,7 +31,7 @@
     "label": "Event Cinemas: Cheap Movie Tickets"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -57,6 +57,12 @@
     {
       "claim": "Student ID and Cinebuzz",
       "quote": "Only valid for single admission with a valid current student ID card and registered Cinebuzz card or barcode.",
+      "url": "https://www.eventcinemas.com.au/Promotions/CheapMovieTickets",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Students at Event Cinemas Australia Fair, Brisbane City and Indooroopilly can see all the biggest blockbusters for just $11.50*.",
       "url": "https://www.eventcinemas.com.au/Promotions/CheapMovieTickets",
       "page_date": null
     }

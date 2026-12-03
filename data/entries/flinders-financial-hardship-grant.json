@@ -31,7 +31,7 @@
     "label": "FUSA: What are the Flinders Student Support Grants?"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -51,6 +51,12 @@
     {
       "claim": "Units",
       "quote": "Have successfully completed at least 36 units of study at Flinders University recently",
+      "url": "https://fusa.edu.au/?p=60149",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
+      "quote": "Available during the second half of the year. The value of the grant awarded will be $500.",
       "url": "https://fusa.edu.au/?p=60149",
       "page_date": null
     }

@@ -37,7 +37,7 @@
   "catches": [
     "Partner offers run for different lengths. Some last a year, some need renewing."
   ],
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -55,5 +55,8 @@
       "label": "GitHub Docs: apply as a student"
     }
   ],
-  "openToAll": true
+  "openToAll": true,
+  "open_questions": [
+    "2026-12-03 changed: Benefits still listed, but the fetched page did not show the age 13+ / degree or diploma eligibility. Page says: \"Free GitHub Pro while you are a student.\""
+  ]
 }

@@ -28,7 +28,7 @@
     "label": "Griffith University: Griffith Accommodation Residential Leadership Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-03",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -41,6 +41,12 @@
   "evidence": [
     {
       "claim": "the key figure",
+      "quote": "$2,500 per trimester for up to three years",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/griffith-accommodation-residential-leadership-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-03",
       "quote": "$2,500 per trimester for up to three years",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/griffith-accommodation-residential-leadership-scholarship",
       "page_date": null
