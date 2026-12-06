@@ -27,7 +27,7 @@
     "label": "Griffith University: Peter and Jenny Hobart Medical Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -60,6 +60,12 @@
       "quote": "enrolled full-time in your third year of study in the Doctor of Medicine at Griffith University",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/peter-and-jenny-hobart-medical-bursary",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "Maximum value is $2,000. Instalments of $1,000 are payable in Trimester 1 and 2.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/peter-and-jenny-hobart-medical-bursary",
+      "page_date": null
     }
   ],
   "cap": "maybe",
@@ -67,5 +73,6 @@
   "states": [
     "qld",
     "tas"
-  ]
+  ],
+  "closes": "2027-04-19"
 }

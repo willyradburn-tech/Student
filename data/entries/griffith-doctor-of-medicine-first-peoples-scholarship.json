@@ -29,7 +29,7 @@
     "label": "Griffith University: Doctor of Medicine First Peoples Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -53,6 +53,12 @@
   "evidence": [
     {
       "claim": "the key figure",
+      "quote": "$20,000 for the duration of the degree",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/doctor-of-medicine-first-peoples-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
       "quote": "$20,000 for the duration of the degree",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/doctor-of-medicine-first-peoples-scholarship",
       "page_date": null

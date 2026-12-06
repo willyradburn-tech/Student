@@ -28,7 +28,7 @@
     "label": "Griffith University: EDG Consulting Civil Engineering Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -66,11 +66,18 @@
       "quote": "be full-time enrolled in the penultimate or final year of the Bachelor of Engineering (Honours),",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/edg-consulting-civil-engineering-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "Maximum value is $8,500, paid in instalments of $4,250 in trimester 1 and trimester 2 only",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/edg-consulting-civil-engineering-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-03-22"
 }

@@ -30,7 +30,7 @@
     "label": "Griffith University: School of ICT Access Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,11 +63,18 @@
       "quote": "demonstrated educational disadvantage based on comprehensive assessment by the University",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/ict-access-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "Maximum value of $5,000, paid in two instalments.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/ict-access-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-01-11"
 }

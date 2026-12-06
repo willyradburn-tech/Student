@@ -29,7 +29,7 @@
     "label": "Griffith University: Avant Foundation Doctor of Medicine Rural Placement Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -70,11 +70,18 @@
       "quote": "be enrolled in the final-year (Phase 3) of the Doctor of Medicine (MD) program",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/avant-foundation-doctor-of-medicine-rural-placement-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "The maximum value is $10,000.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/avant-foundation-doctor-of-medicine-rural-placement-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-02-01"
 }

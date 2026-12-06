@@ -28,7 +28,7 @@
     "label": "Griffith University: AECOM Women in STEM Bachelor of Engineering Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -71,6 +71,12 @@
     {
       "claim": "main eligibility rule",
       "quote": "be full-time enrolled in the penultimate year of the Bachelor of Engineering (Honours), including double degrees",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/aecom-women-in-stem-bachelor-of-engineering-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "Maximum value is $8,500, paid in instalments.",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/aecom-women-in-stem-bachelor-of-engineering-scholarship",
       "page_date": null
     }

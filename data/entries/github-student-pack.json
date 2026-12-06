@@ -37,8 +37,8 @@
   "catches": [
     "Partner offers run for different lengths. Some last a year, some need renewing."
   ],
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "source": {
@@ -58,5 +58,13 @@
   "openToAll": true,
   "open_questions": [
     "2026-12-03 changed: Benefits still listed, but the fetched page did not show the age 13+ / degree or diploma eligibility. Page says: \"Free GitHub Pro while you are a student.\""
+  ],
+  "evidence": [
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "Free GitHub Pro while you are a student.",
+      "url": "https://education.github.com/pack",
+      "page_date": null
+    }
   ]
 }

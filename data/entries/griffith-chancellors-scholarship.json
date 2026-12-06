@@ -29,7 +29,7 @@
     "label": "Griffith University: Chancellor's Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,6 +63,12 @@
     {
       "claim": "main eligibility rule",
       "quote": "demonstrate educational disadvantage based on a comprehensive assessment by the University",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/chancellors-scholarships",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "From $3,000 to $5,000",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/chancellors-scholarships",
       "page_date": null
     }

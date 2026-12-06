@@ -26,7 +26,7 @@
     "label": "Griffith University: Clem Jones Sporting Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -59,11 +59,18 @@
       "quote": "a high level sportsperson, competing at a state or national level",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-clem-jones-sporting-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "Maximum value of $3,000. Instalments of $1,500 are payable in Trimesters 1 and 2",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-clem-jones-sporting-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-01-27"
 }

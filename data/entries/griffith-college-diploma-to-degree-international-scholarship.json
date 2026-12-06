@@ -32,7 +32,7 @@
     "label": "Griffith University: Griffith College Diploma to Degree scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -67,6 +67,12 @@
     {
       "claim": "Citizenship",
       "quote": "Be a citizen of a country other than Australia or New Zealand.",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/griffith-college-diploma-degree",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "AU$3,000 will be deducted from undergraduate tuition fees only",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/griffith-college-diploma-degree",
       "page_date": null
     }

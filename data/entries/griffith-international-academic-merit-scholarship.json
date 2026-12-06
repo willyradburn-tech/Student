@@ -33,7 +33,7 @@
     "label": "Griffith University: International Academic Merit Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -69,6 +69,12 @@
     {
       "claim": "Start dates",
       "quote": "Commence study in Trimester 3, 2025 or any trimester in 2026 or 2027.",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "20% of tuition fees",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship",
       "page_date": null
     }

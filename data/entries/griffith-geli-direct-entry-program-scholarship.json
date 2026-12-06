@@ -32,7 +32,7 @@
     "label": "Griffith University: GELI Direct Entry Program Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -62,6 +62,12 @@
     {
       "claim": "No application",
       "quote": "You don't need to apply for the scholarship.",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/geli-direct-entry-program-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "AU$1,000 will be deducted from undergraduate or postgraduate coursework tuition fees only",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/geli-direct-entry-program-scholarship",
       "page_date": null
     }

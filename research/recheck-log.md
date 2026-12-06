@@ -126,3 +126,16 @@ Needs a person:
 - cathay-pacific-student-fares (changed): Promo code on page is CXSTUDENT; the entry says AUSTUDENT. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
 - github-student-pack (changed): Benefits still listed, but the fetched page did not show the age 13+ / degree or diploma eligibility. https://education.github.com/pack
 - graphisoft-archicad-education (changed): Page redirects to /en-us/education/ and returned only a banner on two fetches, so the offer could not be read. Check by hand. https://www.graphisoft.com/education/
+
+## 2026-12-06
+25 checked: 14 confirmed, 2 closed, 4 changed, 5 gone, 0 blocked.
+Needs a person:
+- spotify-premium-student (changed): Page confirms $7.99/month and up to 4 years, but no free first month is stated on the page. https://www.spotify.com/au/student/
+- student-start-up-loan (gone): Services Australia page returned 404 twice (news item no longer available). https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Redirected to adelaide.edu.au and returned 404 twice. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Redirected to adelaide.edu.au and returned 404 twice. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- adobe-creative-cloud-students (changed): Page now shows A$19.99/mo first year (limited-time offer, ends 6 Dec) then A$63.99/mo; entry says A$23.99 first year. https://www.adobe.com/au/creativecloud/buy/students.html
+- belvoir-student-saver (gone): Ticket prices page returned 404 twice. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- cathay-pacific-student-fares (changed): Discount unchanged, but the promotion code on the page is CXSTUDENT, not AUSTUDENT. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
+- graphisoft-archicad-education (gone): Page redirected to en-us/education and shows only a heading with no mention of the free Archicad licence. https://www.graphisoft.com/education/
+- griffith-ej-smith-scholarship (changed): Amounts match, but eligibility is limited to residents of or people relocating from Jimboomba, Qld, which the entry omits. Closes 2027-03-15. https://www.griffith.edu.au/scholarships/scholarship-listings/ej-smith-scholarship

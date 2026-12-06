@@ -30,7 +30,7 @@
     "label": "Griffith University: George Alexander Foundation Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -72,11 +72,18 @@
       "quote": "be relocating, or need to move away from home, in order to study an undergraduate degree",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-george-alexander-foundation-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "From 2027 the maximum value is $30,000, paid in instalments over a maximum of three years.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-george-alexander-foundation-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-01-18"
 }

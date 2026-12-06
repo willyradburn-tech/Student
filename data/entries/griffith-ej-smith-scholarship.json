@@ -28,7 +28,7 @@
     "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/ej-smith-scholarship",
     "label": "Griffith University: EJ Smith Scholarship"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -79,5 +79,8 @@
   "institution": "griffith",
   "states": [
     "qld"
+  ],
+  "open_questions": [
+    "2026-12-06 changed: Amounts match, but eligibility is limited to residents of or people relocating from Jimboomba, Qld, which the entry omits. Closes 2027-03-15. Page says: \"reside in, or be relocating for study from, the Jimboomba community in Queensland.\""
   ]
 }

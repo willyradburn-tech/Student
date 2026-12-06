@@ -30,7 +30,7 @@
     "label": "Griffith University: GBS Aboriginal and Torres Strait Islander Peoples Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-06",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -72,11 +72,18 @@
       "quote": "$20,000 for a double degree",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/Griffith-Business-School-first-peoples-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-06",
+      "quote": "$15,000 for a single degree (240 CP)",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/Griffith-Business-School-first-peoples-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-02-15"
 }
