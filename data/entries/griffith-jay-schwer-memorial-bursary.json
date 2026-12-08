@@ -29,7 +29,7 @@
     "label": "Griffith University: Jay Schwer Memorial Bursary for Mature Age Students"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -65,11 +65,18 @@
       "quote": "aged 30 years or over.",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/jay-schwer-memorial-bursary-for-mature-age-students",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "This bursary is valued at $500, payable in a single instalment.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/jay-schwer-memorial-bursary-for-mature-age-students",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-06-30"
 }

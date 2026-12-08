@@ -33,7 +33,7 @@
     "label": "Griffith University: John Willett International Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -71,11 +71,18 @@
       "quote": "Apply by: 24 January 2028",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/john-willett-international-endowed-scholarship/",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "The Scholarship covers 50% of postgraduate coursework tuition fees only for the duration of the program",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/john-willett-international-endowed-scholarship/",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2028-01-24"
 }

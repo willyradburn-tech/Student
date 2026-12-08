@@ -29,7 +29,7 @@
     "label": "Griffith University: Karl Morris Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -62,11 +62,18 @@
       "quote": "be commencing at least second year of the required program (have completed a minimum of 80CP)",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/karl-morris-scholarships",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Maximum value is $5,000, paid in instalments.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/karl-morris-scholarships",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-03-15"
 }

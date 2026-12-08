@@ -29,7 +29,7 @@
     "label": "Griffith University: Laurenson Family Imagine Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -61,6 +61,12 @@
     {
       "claim": "the key figure",
       "quote": "Maximum value is $1,500, paid in instalments.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/laurenson-family-imagine-bursary",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Apply by Monday 23 March 2026, 4pm",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/laurenson-family-imagine-bursary",
       "page_date": null
     }

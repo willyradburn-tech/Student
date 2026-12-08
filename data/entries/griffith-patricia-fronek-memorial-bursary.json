@@ -26,7 +26,7 @@
     "label": "Griffith University: Patricia Fronek Memorial Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -53,11 +53,18 @@
       "quote": "demonstrate financial hardship based on a comprehensive assessment by the University",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/patricia-fronek-memorial-bursary",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Maximum value is $1,000, payable in a single instalment",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/patricia-fronek-memorial-bursary",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-04-19"
 }

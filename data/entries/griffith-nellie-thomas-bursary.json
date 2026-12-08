@@ -30,7 +30,7 @@
     "label": "Griffith University: Nellie Thomas Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,11 +63,18 @@
       "quote": "Aboriginal and/or Torres Strait Islander",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-nellie-thomas-bursary",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Maximum value is $2,000, payable in a single instalment.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-nellie-thomas-bursary",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-04-19"
 }

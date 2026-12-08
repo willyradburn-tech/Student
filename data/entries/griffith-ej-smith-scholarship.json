@@ -28,8 +28,8 @@
     "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/ej-smith-scholarship",
     "label": "Griffith University: EJ Smith Scholarship"
   },
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -73,6 +73,12 @@
       "quote": "reside in, or be relocating for study from, the Jimboomba community in Queensland.",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/ej-smith-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "$15,000 for a single degree (240 CP); $20,000 for a double degree (320 CP).",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/ej-smith-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
@@ -82,5 +88,6 @@
   ],
   "open_questions": [
     "2026-12-06 changed: Amounts match, but eligibility is limited to residents of or people relocating from Jimboomba, Qld, which the entry omits. Closes 2027-03-15. Page says: \"reside in, or be relocating for study from, the Jimboomba community in Queensland.\""
-  ]
+  ],
+  "closes": "2027-03-15"
 }

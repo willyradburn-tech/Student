@@ -44,5 +44,6 @@
   "open_questions": [
     "2026-12-03 changed: Page redirects to /en-us/education/ and returned only a banner on two fetches, so the offer could not be read. Check by hand.",
     "2026-12-06 gone: Page redirected to en-us/education and shows only a heading with no mention of the free Archicad licence."
-  ]
+  ],
+  "manual_check": "2026-12-08"
 }

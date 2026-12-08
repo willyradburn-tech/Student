@@ -28,7 +28,7 @@
     "label": "Griffith University: Mannu Kala Foundation MD Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -56,11 +56,18 @@
       "quote": "demonstrate educational disadvantage based on a comprehensive assessment by the University",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/mannu-kala-foundation-md-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Apply by Tuesday 27 January 2026 4pm",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/mannu-kala-foundation-md-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "closed"
 }

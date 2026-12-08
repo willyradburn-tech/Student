@@ -139,3 +139,16 @@ Needs a person:
 - cathay-pacific-student-fares (changed): Discount unchanged, but the promotion code on the page is CXSTUDENT, not AUSTUDENT. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
 - graphisoft-archicad-education (gone): Page redirected to en-us/education and shows only a heading with no mention of the free Archicad licence. https://www.graphisoft.com/education/
 - griffith-ej-smith-scholarship (changed): Amounts match, but eligibility is limited to residents of or people relocating from Jimboomba, Qld, which the entry omits. Closes 2027-03-15. https://www.griffith.edu.au/scholarships/scholarship-listings/ej-smith-scholarship
+
+## 2026-12-08
+25 checked: 12 confirmed, 5 closed, 3 changed, 4 gone, 1 blocked.
+Needs a person:
+- spotify-premium-student (changed): Price and eligibility match, but the fetched page text does not mention the free first month. It may only be in a part of the page the scrape left out. https://www.spotify.com/au/student/
+- student-start-up-loan (gone): 404 twice: 'The news item you're looking for is no longer available.' The July to December 2026 news page has been removed; the entry needs a new source page. https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): 404 twice after redirect to adelaide.edu.au. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): 404 twice after redirect to adelaide.edu.au. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- adobe-creative-cloud-students (changed): Price matches (A$23.99 then A$63.99), but eligibility is now broader: includes primary and secondary schools and qualified online courses. Page moved to https://www.adobe.com/au/education/students/creativecloud.html https://www.adobe.com/au/creativecloud/buy/students.html
+- belvoir-student-saver (gone): Ticket prices page returned 404 twice. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- cathay-pacific-student-fares (changed): Promo code is now CXSTUDENT, but the entry name says AUSTUDENT. Discount and eligibility match. Offer ends 30 Dec 2027. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
+Site blocks automated reading, check by hand:
+- graphisoft-archicad-education: https://www.graphisoft.com/education/

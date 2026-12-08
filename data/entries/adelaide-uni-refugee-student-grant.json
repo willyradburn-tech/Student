@@ -89,6 +89,7 @@
     "2026-11-29 gone: Page 404s on adelaide.edu.au. Page says: \"Page not found ERROR 404\"",
     "2026-12-01 gone: Page returns 404. Page says: \"Sorry, we can't find that page.\"",
     "2026-12-03 gone: Redirects to adelaide.edu.au and returned 404 twice. Page says: \"Sorry, we can't find that page.\"",
-    "2026-12-06 gone: Redirected to adelaide.edu.au and returned 404 twice."
+    "2026-12-06 gone: Redirected to adelaide.edu.au and returned 404 twice.",
+    "2026-12-08 gone: 404 twice after redirect to adelaide.edu.au."
   ]
 }

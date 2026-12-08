@@ -28,7 +28,7 @@
     "label": "Griffith University: Olsson Family Engineering Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -66,11 +66,18 @@
       "quote": "be full-time enrolled in your second or third year of the Bachelor of Engineering at Griffith University",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/olsson-family-engineering-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Maximum value is $10,000, paid in two instalments.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/olsson-family-engineering-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-03-22"
 }

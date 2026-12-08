@@ -28,7 +28,7 @@
     "label": "Griffith University: Pulsestart Nursing and Midwifery Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -64,6 +64,12 @@
     {
       "claim": "main eligibility rule",
       "quote": "be a Griffith Bachelor of Nursing or Bachelor of Midwifery program student and completed a minimum of 40CP (credit points)",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/pulsestart-nursing-midwifery-bursary",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "Apply by Monday 17 August 2026, 4pm",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/pulsestart-nursing-midwifery-bursary",
       "page_date": null
     }

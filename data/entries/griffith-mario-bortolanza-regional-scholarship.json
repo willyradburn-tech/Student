@@ -28,7 +28,7 @@
     "label": "Griffith University: Mario Bortolanza Regional Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-08",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -79,11 +79,18 @@
       "quote": "relocating from a rural, regional or remote location in Queensland.",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-mario-bortolanza-regional-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-08",
+      "quote": "The scholarship is valued at up to $5,000 per year, paid in two equal instalments after the census date in Trimester 1 and Trimester 2 only.",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/the-mario-bortolanza-regional-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-04-12"
 }
