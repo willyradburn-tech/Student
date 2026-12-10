@@ -20,7 +20,7 @@
     "label": "Griffith University Gold Coast Student Guild: home page"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -34,6 +34,12 @@
     {
       "claim": "free tenancy advice",
       "quote": "QSTARS offers free, confidential tenancy advice every Monday at the Guild Reception (G07).",
+      "url": "https://gugcstudentguild.com.au/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Get free, confidential advice on bond disputes, maintenance issues, and leases you can't quite decode. Date: Mondays",
       "url": "https://gugcstudentguild.com.au/",
       "page_date": null
     }

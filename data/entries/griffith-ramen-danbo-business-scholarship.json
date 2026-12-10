@@ -34,7 +34,7 @@
     "label": "Griffith University: Ramen Danbo Business Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -82,11 +82,18 @@
       "quote": "Apply by: 5 March 2027",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/ramen-danbo-business-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Award value $5,000 | Be an International student with Japanese citizenship.",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/ramen-danbo-business-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-03-05"
 }

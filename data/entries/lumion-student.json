@@ -21,7 +21,7 @@
     "label": "Lumion: Educational licenses"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -34,6 +34,12 @@
     {
       "claim": "Renewable free",
       "quote": "Easily renew your free license as long as you're still a student",
+      "url": "https://lumion.com/product/educational-licenses",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Lumion Student is available for 1 year | Easily renew your free license as long as you're still a student",
       "url": "https://lumion.com/product/educational-licenses",
       "page_date": null
     }

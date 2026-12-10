@@ -19,8 +19,8 @@
   "catches": [
     "After 4 years it moves to Premium Individual at $15.99 a month."
   ],
-  "status": "rechecking",
-  "verified": "2026-10-12",
+  "status": "verified",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -38,5 +38,13 @@
     "2026-12-03 changed: $7.99/month and eligibility still stated, but the fetched text did not show the free first month. Page says: \"Yes, if you are enrolled at an accredited institution of higher education that is eligible for the offer, and you are over 18. You can get Premium Student for up to 4 years.\"",
     "2026-12-06 changed: Page confirms $7.99/month and up to 4 years, but no free first month is stated on the page. Page says: \"You will be charged $7.99/month.\"",
     "2026-12-08 changed: Price and eligibility match, but the fetched page text does not mention the free first month. It may only be in a part of the page the scrape left out. Page says: \"You will be charged $7.99/month.\""
+  ],
+  "evidence": [
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Only $7.99/month after. Cancel anytime. | Yes, if you are enrolled at an accredited institution of higher education that is eligible for the offer, and you are over 18. You can get Premium Student for up to 4 years.",
+      "url": "https://www.spotify.com/au/student/",
+      "page_date": null
+    }
   ]
 }

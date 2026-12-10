@@ -19,7 +19,7 @@
     "label": "IDEA StatiCa: Students and universities"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -33,6 +33,12 @@
     {
       "claim": "Free 12 months",
       "quote": "Students and teachers can apply for a free 12-month educational license of IDEA StatiCa.",
+      "url": "https://www.ideastatica.com/pricing/students-universities",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Students and teachers can apply for a free 12-month educational license of IDEA StatiCa. | Applicants must verify their student or teacher status",
       "url": "https://www.ideastatica.com/pricing/students-universities",
       "page_date": null
     }

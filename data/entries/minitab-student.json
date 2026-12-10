@@ -19,7 +19,7 @@
     "label": "Minitab: Academic"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -38,6 +38,12 @@
     {
       "claim": "6-month price",
       "quote": "$49.99 USD",
+      "url": "https://www.minitab.com/en-us/academic/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "$49.99 USD 6 Month Rental | $79.99 USD 12 Month Rental",
       "url": "https://www.minitab.com/en-us/academic/",
       "page_date": null
     }

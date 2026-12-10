@@ -47,10 +47,10 @@
     "label": "Services Australia: Student Start-up Loan applications"
   },
   "open_questions": [
-    "2026-11-29 gone: Page 404s (Services Australia news item removed). Page says: \"We can't find this news item. The news item you’re looking for is no longer available.\"",
     "2026-12-01 gone: Page returns 404 / 'We can't find this news item'. Page says: \"The news item you’re looking for is no longer available.\"",
     "2026-12-03 gone: Services Australia news page returned 404 twice. Page says: \"The news item you’re looking for is no longer available.\"",
     "2026-12-06 gone: Services Australia page returned 404 twice (news item no longer available).",
-    "2026-12-08 gone: 404 twice: 'The news item you're looking for is no longer available.' The July to December 2026 news page has been removed; the entry needs a new source page."
+    "2026-12-08 gone: 404 twice: 'The news item you're looking for is no longer available.' The July to December 2026 news page has been removed; the entry needs a new source page.",
+    "2026-12-10 gone: Page returns 404 (checked twice); the Services Australia news item has been removed. Figure and round need review. Page says: \"The news item you're looking for is no longer available.\""
   ]
 }

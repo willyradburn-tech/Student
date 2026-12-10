@@ -22,7 +22,7 @@
     "label": "Lucid: Lucidchart for education"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -35,6 +35,12 @@
     {
       "claim": "Higher ed",
       "quote": "Higher education student or professor? We've got you covered.",
+      "url": "https://lucid.co/lucidchart/use-cases/education",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Students and educators are eligible for a free Education account!",
       "url": "https://lucid.co/lucidchart/use-cases/education",
       "page_date": null
     }

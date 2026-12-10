@@ -152,3 +152,13 @@ Needs a person:
 - cathay-pacific-student-fares (changed): Promo code is now CXSTUDENT, but the entry name says AUSTUDENT. Discount and eligibility match. Offer ends 30 Dec 2027. https://flights.cathaypacific.com/en_AU/offers/student-flights.html
 Site blocks automated reading, check by hand:
 - graphisoft-archicad-education: https://www.graphisoft.com/education/
+
+## 2026-12-10
+25 checked: 18 confirmed, 1 closed, 2 changed, 4 gone, 0 blocked.
+Needs a person:
+- student-start-up-loan (gone): Page returns 404 (checked twice); the Services Australia news item has been removed. Figure and round need review. https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): 404 twice (adelaideuni.edu.au redirects to adelaide.edu.au, which returns 404). https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): 404 twice (adelaideuni.edu.au redirects to adelaide.edu.au, which returns 404). https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- belvoir-student-saver (gone): 404 twice on the ticket-prices URL. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Page now says 'from $10,000' (entry says 'up to $10,000'). Applications closed Monday 7 December 2026, 4pm. Page also lists an extra eligibility rule: have completed secondary school within the previous two years. https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
+- malaysia-airlines-mhexplorer (changed): Page says up to 15% off flights; entry says up to 30%. Age range 13 to 26 unchanged. https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html

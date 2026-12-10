@@ -33,7 +33,7 @@
     "label": "Griffith University: Scott Reid Memorial Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -81,11 +81,18 @@
       "quote": "Apply by: 1 November 2026",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/scott-reid-memorial-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "The scholarship is valued at $5,000 in total. | Be a citizen of Papua New Guinea or demonstrate affinity with the Papua New Guinea community.",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/scott-reid-memorial-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-06-13"
 }

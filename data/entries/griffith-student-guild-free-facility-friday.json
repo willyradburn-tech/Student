@@ -20,7 +20,7 @@
     "label": "Griffith University Gold Coast Student Guild: home page"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -34,6 +34,12 @@
     {
       "claim": "free facility access",
       "quote": "Every Friday during the trimester, you can use the Uni Fitness gym (G07), Aquatic Centre (G45) and athletics track free",
+      "url": "https://gugcstudentguild.com.au/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Thinking about a gym membership but not ready to commit? Every Friday during the trimester, you can use the Uni Fitness gym (G07), Aquatic Centre (G45), and athletics track (G44)",
       "url": "https://gugcstudentguild.com.au/",
       "page_date": null
     }

@@ -35,7 +35,7 @@
     "label": "Griffith University: Vice Chancellor's International Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -73,11 +73,18 @@
       "quote": "Apply by: 28 November 2026",
       "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Award value 50% of tuition fees | Be a citizen of a country other than Australia or New Zealand.",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2027-04-10"
 }

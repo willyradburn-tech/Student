@@ -34,8 +34,8 @@
     "Adobe may ask for proof after purchase. Outside North America you have six days to send it.",
     "After you graduate, education pricing continues for one year."
   ],
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "source": {
@@ -61,5 +61,13 @@
     "2026-12-06 changed: Page now shows A$19.99/mo first year (limited-time offer, ends 6 Dec) then A$63.99/mo; entry says A$23.99 first year. Page says: \"Pay A$19.99/moincl. GST (A$239.88/yr) for the first year and A$63.99/moincl. GST (A$767.88/yr) thereafter.\"",
     "2026-12-08 changed: Price matches (A$23.99 then A$63.99), but eligibility is now broader: includes primary and secondary schools and qualified online courses. Page moved to https://www.adobe.com/au/education/students/creativecloud.html Page says: \"Eligible students are currently enrolled at an accredited educational institution or online platform, such as:\""
   ],
-  "openToAll": true
+  "openToAll": true,
+  "evidence": [
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Pay A$23.99/mo incl. GST (A$287.88/yr) in your first year, then A$63.99/mo incl. GST (A$767.88/yr) thereafter. | The Adobe Creative Cloud student discount is available to current students aged 13 and older.",
+      "url": "https://www.adobe.com/au/creativecloud/buy/students.html",
+      "page_date": null
+    }
+  ]
 }

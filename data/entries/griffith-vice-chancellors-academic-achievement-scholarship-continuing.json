@@ -26,7 +26,7 @@
     "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students",
     "label": "Griffith University: VC's Academic Achievement Scholarship for Continuing Students"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -69,5 +69,8 @@
   "institution": "griffith",
   "states": [
     "qld"
+  ],
+  "open_questions": [
+    "2026-12-10 changed: Page now says 'from $10,000' (entry says 'up to $10,000'). Applications closed Monday 7 December 2026, 4pm. Page also lists an extra eligibility rule: have completed secondary school within the previous two years. Page says: \"Cash (from $10,000) + Student Academy of Excellence offer\""
   ]
 }

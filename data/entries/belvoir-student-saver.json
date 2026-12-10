@@ -65,6 +65,7 @@
     "2026-12-01 gone: Page returns 404. Page says: \"Unfortunately, the requested page does not exist.\"",
     "2026-12-03 gone: Ticket prices page returned 404 twice. Page says: \"Unfortunately, the requested page does not exist.\"",
     "2026-12-06 gone: Ticket prices page returned 404 twice.",
-    "2026-12-08 gone: Ticket prices page returned 404 twice."
+    "2026-12-08 gone: Ticket prices page returned 404 twice.",
+    "2026-12-10 gone: 404 twice on the ticket-prices URL. Page says: \"Unfortunately, the requested page does not exist.\""
   ]
 }

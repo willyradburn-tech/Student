@@ -27,7 +27,7 @@
     "label": "Griffith University: Vice Chancellor's Academic Achievement Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -54,11 +54,18 @@
       "quote": "receive an unadjusted ATAR (Australian Tertiary Admission Rank) of 95.45 or above",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship/",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Cash (from $15,000) + Student Academy of Excellence offer + access to a travel grant | be a commencing undergraduate student in Trimester 1, 2027",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship/",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "2026-12-21"
 }

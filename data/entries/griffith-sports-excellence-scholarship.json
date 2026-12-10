@@ -28,7 +28,7 @@
     "label": "Griffith University: Griffith Sports Excellence Scholarships"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -56,11 +56,18 @@
       "quote": "$5,000 for the Griffith Sports Excellence Development Scholarship",
       "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/griffith-sports-excellence-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Apply by Tuesday 17 November 2026, 11.59pm | $28,000 for the Griffith Sports Excellence Full Scholarship",
+      "url": "https://www.griffith.edu.au/scholarships/scholarship-listings/griffith-sports-excellence-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "griffith",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "closed"
 }

@@ -26,7 +26,7 @@
     "url": "https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html",
     "label": "Malaysia Airlines Australia: MHexplorer"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -49,5 +49,8 @@
       "url": "https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html",
       "page_date": null
     }
+  ],
+  "open_questions": [
+    "2026-12-10 changed: Page says up to 15% off flights; entry says up to 30%. Age range 13 to 26 unchanged. Page says: \"Up to 15% off on flights all year round Exclusive savings on Malaysia Airlines and Firefly flights. | MHexplorer is a travel programme by Malaysia Airlines for students aged 13 to 26.\""
   ]
 }

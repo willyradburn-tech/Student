@@ -28,8 +28,8 @@
     "url": "https://flights.cathaypacific.com/en_AU/offers/student-flights.html",
     "label": "Cathay Pacific Australia: Student fares"
   },
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -42,6 +42,12 @@
     {
       "claim": "Offer end date",
       "quote": "Offer ends: 01 Dec 2026",
+      "url": "https://flights.cathaypacific.com/en_AU/offers/student-flights.html",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Enjoy up to 10% off Economy, Premium Economy and Business class fares*. | As long as you have valid proof of student status# - such as an International Student Identity Card (ISIC), student visa, student number or admission letter - you're eligible.",
       "url": "https://flights.cathaypacific.com/en_AU/offers/student-flights.html",
       "page_date": null
     }

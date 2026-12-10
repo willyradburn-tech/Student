@@ -20,7 +20,7 @@
     "label": "Miro: Education"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -33,6 +33,12 @@
     {
       "claim": "Duration",
       "quote": "2 years",
+      "url": "https://miro.com/education-whiteboard/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Student Free ... 2 years",
       "url": "https://miro.com/education-whiteboard/",
       "page_date": null
     }

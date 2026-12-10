@@ -19,7 +19,7 @@
     "label": "JMP: Student Edition"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-10",
   "cadence": "high",
   "review": "approved",
   "evidence": [
@@ -32,6 +32,12 @@
     {
       "claim": "Renewal",
       "quote": "Renew – at no cost – every 12 months for as long as you are eligible.",
+      "url": "https://www.jmp.com/en/academic/jmp-student-edition",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-10",
+      "quote": "Free for qualified students, instructors, and academic researchers currently enrolled or employed at a degree granting institution. Renew - at no cost - every 12 months for as long as you are eligible.",
       "url": "https://www.jmp.com/en/academic/jmp-student-edition",
       "page_date": null
     }
