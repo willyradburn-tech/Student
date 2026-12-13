@@ -27,7 +27,7 @@
     "label": "Qatar Airways Australia: Student Club"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -46,6 +46,12 @@
     {
       "claim": "Age",
       "quote": "You need to be between the ages of 18 and 30 years old.",
+      "url": "https://www.qatarairways.com/en-au/student-club.html",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
+      "quote": "Save 10% on your first flight, 15% on your second flight and 20% on your third and fourth flights.",
       "url": "https://www.qatarairways.com/en-au/student-club.html",
       "page_date": null
     }

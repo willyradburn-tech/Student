@@ -162,3 +162,24 @@ Needs a person:
 - belvoir-student-saver (gone): 404 twice on the ticket-prices URL. https://belvoir.com.au/visiting-belvoir/ticket-prices/
 - griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Page now says 'from $10,000' (entry says 'up to $10,000'). Applications closed Monday 7 December 2026, 4pm. Page also lists an extra eligibility rule: have completed secondary school within the previous two years. https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
 - malaysia-airlines-mhexplorer (changed): Page says up to 15% off flights; entry says up to 30%. Age range 13 to 26 unchanged. https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html
+
+## 2026-12-13
+25 checked: 8 confirmed, 0 closed, 5 changed, 12 gone, 0 blocked.
+Needs a person:
+- student-start-up-loan (gone): Source URL returned 404 twice; the July-December 2026 announcement has been removed. https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Source URL returned 404 twice; redirects to adelaide.edu.au, which has no such page. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Source URL returned 404 twice; redirects to adelaide.edu.au, which has no such page. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- belvoir-student-saver (gone): Source URL returned 404 twice; ticket prices page no longer exists. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Apply-by date was Monday 7 December 2026, now passed. Page says 'from $10,000' (we say 'up to') and also requires AU/NZ citizenship or PR/humanitarian visa and secondary school completed within the previous two years. https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
+- malaysia-airlines-mhexplorer (changed): Discount is now up to 15%, not up to 30%. https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html
+- mq-education-costs-scholarship (gone): Source URL returned 404 twice; Macquarie 'page not found'. https://www.mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-education-costs-scholarship
+- mq-higher-study-scholarship (gone): Source URL returned 404 twice; Macquarie 'page not found'. https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-university-higher-study-scholarship-full-time-rate
+- mq-regional-remote-support-scholarship (gone): Source URL returned 404 twice; Macquarie 'page not found'. https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-regional-and-remote-support-scholarship
+- mtc-concession-rush (gone): Source URL returned 404 twice; MTC ticket prices and discounts page no longer exists. https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- mtc-under-30 (gone): Source URL returned 404 twice; MTC ticket prices and discounts page no longer exists. https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- museums-victoria-immigration-museum-free-student-entry (gone): Source URL returned 404 twice; Museums Victoria admission prices page not found. https://museumsvictoria.com.au/immigrationmuseum/visiting/admission-prices
+- museums-victoria-melbourne-museum-free-student-entry (gone): Source URL returned 404 twice; Museums Victoria admission prices page not found. https://museumsvictoria.com.au/melbournemuseum/visiting/admission-prices
+- museums-victoria-scienceworks-free-student-entry (gone): Source URL returned 404 twice; Museums Victoria admission prices page not found. https://museumsvictoria.com.au/scienceworks/visiting/admission-prices
+- nt-free-public-buses (changed): Free travel ends after 24 January 2027; university and TAFE students will then pay $1 per 3 hours. https://nt.gov.au/driving/public-transport-cycling/public-buses/fares
+- opera-australia-concession (changed): Page loaded with only the heading 'Special Offers'; concession details could not be read. Check by hand. https://opera.org.au/buy/special-offers
+- opera-australia-student-rush (changed): Only the page description could be read; it now mentions secondary students, with no $35 Student Rush for tertiary students shown. Check by hand. https://opera.org.au/buy/opera-for-students

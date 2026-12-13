@@ -28,7 +28,7 @@
     "label": "Qantas Hong Kong: Student offer"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -53,6 +53,12 @@
     {
       "claim": "Route",
       "quote": "This offer is only valid for Qantas-operated flights departing from Hong Kong to Australia or New Zealand.",
+      "url": "https://www.qantas.com/hk/en/promotions/student-offer.html",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
+      "quote": "To be eligible for this offer, you must hold a valid International Student Identity Card (ISIC), provide proof of enrolment in a full-time course at an accredited educational institution in Australia or New Zealand, and be travelling on a valid student visa.",
       "url": "https://www.qantas.com/hk/en/promotions/student-offer.html",
       "page_date": null
     }

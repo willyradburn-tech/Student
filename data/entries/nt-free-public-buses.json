@@ -24,7 +24,7 @@
     "url": "https://nt.gov.au/driving/public-transport-cycling/public-buses/fares",
     "label": "NT.GOV.AU: Bus tickets and fares"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -60,5 +60,8 @@
   ],
   "states": [
     "nt"
+  ],
+  "open_questions": [
+    "2026-12-13 changed: Free travel ends after 24 January 2027; university and TAFE students will then pay $1 per 3 hours. Page says: \"Bus fares will return to public bus services across Alice Springs, Darwin, Palmerston and connecting rural areas from Monday 25 January 2027.\""
   ]
 }

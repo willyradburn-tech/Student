@@ -33,7 +33,7 @@
     "label": "NT.GOV.AU: Tertiary fares reimbursement within the NT"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -78,6 +78,12 @@
       "claim": "Who it's for",
       "quote": "living away from home and studying full-time in an NT or interstate tertiary institution",
       "url": "https://nt.gov.au/learning/student-financial-help-and-scholarships/financial-help-for-isolated-students/tertiary-fares-reimbursement-schemes",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
+      "quote": "A maximum of three return trips per academic year may be reimbursed.",
+      "url": "https://nt.gov.au/learning/student-financial-help-and-scholarships/financial-help-for-isolated-students/tertiary-fares-reimbursement-schemes/tertiary-fares-reimbursement-within-the-nt",
       "page_date": null
     }
   ],

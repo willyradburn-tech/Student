@@ -29,7 +29,7 @@
     "label": "Melbourne Theatre Company: Seat Savers"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -55,6 +55,12 @@
     {
       "claim": "Tuesday release",
       "quote": "On Tuesdays from 12pm – 4pm we release an allocation of $29 tickets",
+      "url": "https://www.mtc.com.au/plays-and-tickets/ticket-information/seat-savers/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
+      "quote": "People holding a valid Australian issued concession card (Government Health Care Card, Pensioner Concession Card, full time student ID or MEAA membership) can purchase these tickets by clicking the link below.",
       "url": "https://www.mtc.com.au/plays-and-tickets/ticket-information/seat-savers/",
       "page_date": null
     }

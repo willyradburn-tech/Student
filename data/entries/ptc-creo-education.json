@@ -21,12 +21,18 @@
     "label": "PTC: Free education software"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "evidence": [
     {
       "claim": "Free for uni students",
+      "quote": "College and university students and educators get access to Creo—free of charge.",
+      "url": "https://www.ptc.com/en/products/education/free-software",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
       "quote": "College and university students and educators get access to Creo—free of charge.",
       "url": "https://www.ptc.com/en/products/education/free-software",
       "page_date": null

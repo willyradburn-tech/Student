@@ -31,7 +31,7 @@
     "label": "NT.GOV.AU: Tertiary fares reimbursement interstate"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -70,6 +70,12 @@
     {
       "claim": "Course not available in NT",
       "quote": "the course must not be available at Charles Darwin University or any other registered training authority within the NT.",
+      "url": "https://nt.gov.au/learning/student-financial-help-and-scholarships/financial-help-for-isolated-students/tertiary-fares-reimbursement-schemes/tertiary-fares-reimbursement-interstate",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
+      "quote": "A maximum of 2 return trips per academic year may be reimbursed.",
       "url": "https://nt.gov.au/learning/student-financial-help-and-scholarships/financial-help-for-isolated-students/tertiary-fares-reimbursement-schemes/tertiary-fares-reimbursement-interstate",
       "page_date": null
     }

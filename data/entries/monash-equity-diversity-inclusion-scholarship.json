@@ -31,7 +31,7 @@
     "label": "Monash: Equity, Diversity and Inclusion Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-13",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -64,10 +64,16 @@
       "quote": "Applications close 31 May and 31 October each year",
       "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-equity-diversity-and-inclusion-scholarship",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-13",
+      "quote": "$41,100 p.a (2027 rate)",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-equity-diversity-and-inclusion-scholarship",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-31",
+  "closes": "2027-05-31",
   "institution": "monash",
   "states": [
     "vic"

@@ -28,7 +28,7 @@
     "url": "https://opera.org.au/buy/opera-for-students",
     "label": "Opera Australia: Opera for Students"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -63,5 +63,8 @@
   "states": [
     "nsw",
     "vic"
+  ],
+  "open_questions": [
+    "2026-12-13 changed: Only the page description could be read; it now mentions secondary students, with no $35 Student Rush for tertiary students shown. Check by hand. Page says: \"This is a program offering discounted tickets to secondary students, for selected performances.\""
   ]
 }

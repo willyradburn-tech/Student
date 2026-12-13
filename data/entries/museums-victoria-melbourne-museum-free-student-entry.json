@@ -22,7 +22,7 @@
     "url": "https://museumsvictoria.com.au/melbournemuseum/visiting/admission-prices",
     "label": "Museums Victoria: Melbourne Museum admission prices"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -49,5 +49,8 @@
   ],
   "states": [
     "vic"
+  ],
+  "open_questions": [
+    "2026-12-13 gone: Source URL returned 404 twice; Museums Victoria admission prices page not found."
   ]
 }
