@@ -30,7 +30,7 @@
     "label": "QUT: Child Care Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-15",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -60,11 +60,18 @@
       "quote": "currently attending an early childhood education and care service in Australia",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0004/1583914/qut-child-care-bursary-terms-2026.pdf",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-15",
+      "quote": "you must submit an application online before 11.59 PM, Friday 30 October 2026",
+      "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-child-care-bursary",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "qut",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "closed"
 }

@@ -33,7 +33,7 @@
     "label": "QUT: CS Energy Indigenous Scholarship terms"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-15",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -78,6 +78,12 @@
     {
       "claim": "Low SES",
       "quote": "Must come from a low socio-economic background.",
+      "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0007/1407616/qut-cs-energy-indigneous-scholarship-terms-conditions.pdf",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-15",
+      "quote": "The CS Energy Indigenous Scholarship (‘the Scholarship’) is an industry scholarship valued at $10,000, offered to commencing or continuing Aboriginal and Torres Strait Islander students.",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0007/1407616/qut-cs-energy-indigneous-scholarship-terms-conditions.pdf",
       "page_date": null
     }

@@ -32,7 +32,7 @@
     "label": "QUT: Equity WIL Bursaries"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-15",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -58,6 +58,12 @@
       "claim": "Must be in a mandatory placement unit",
       "quote": "Must be admitted in a QUT award course and enrolled in a placement unit that is mandatory for that QUT award course",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0003/1557093/qut-equity-work-integrated-learning-bursaries-terms-and-conditions.pdf",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-15",
+      "quote": "If your placement is more than 6 weeks in length, you may receive $3,000.",
+      "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/equity-work-integrated-learning-wil-bursaries",
       "page_date": null
     }
   ],

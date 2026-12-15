@@ -28,8 +28,8 @@
     "url": "https://opera.org.au/buy/opera-for-students",
     "label": "Opera Australia: Opera for Students"
   },
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-15",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -56,6 +56,12 @@
     {
       "claim": "Seat and fee limits",
       "quote": "You may be offered any seat from B Reserve to restricted view — depending on availability.",
+      "url": "https://opera.org.au/buy/opera-for-students",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-15",
+      "quote": "Are you a full-time student at an Australian institution? Bam! With appropriate ID, you can buy a $35 ticket from 9am on the day of selected performances.",
       "url": "https://opera.org.au/buy/opera-for-students",
       "page_date": null
     }

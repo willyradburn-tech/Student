@@ -27,7 +27,7 @@
     "label": "QUT: Joan Penridge Commemorative Award"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-15",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -65,11 +65,18 @@
       "quote": "Must be enrolled as a full-time student at QUT (36 credit points or above).",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0006/1528710/joan-penridge-commemorative-award-terms-and-conditions-2026.pdf",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-15",
+      "quote": "Applications for 2026 have closed. Application key dates for the 2027 award round will be published on this website when confirmed.",
+      "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/joan-penridge-commemorative-award",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "qut",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "closed"
 }

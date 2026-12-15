@@ -26,8 +26,8 @@
     "url": "https://opera.org.au/buy/special-offers",
     "label": "Opera Australia: Special Offers"
   },
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-15",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -54,6 +54,12 @@
     {
       "claim": "Sydney and Melbourne",
       "quote": "in both Sydney and Melbourne.",
+      "url": "https://opera.org.au/buy/special-offers",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-15",
+      "quote": "Concession pricing is available for most performances (excluding Saturday evenings) for full Australian pensioners, full-time Australian students and children aged 16 years and under in both Sydney and Melbourne.",
       "url": "https://opera.org.au/buy/special-offers",
       "page_date": null
     }
