@@ -31,7 +31,7 @@
     "label": "RMIT: Accommodation Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,10 +63,16 @@
       "quote": "This scholarship provides $6,000 for one year for full-time enrolled students",
       "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-accommodation",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-17",
+      "quote": "This scholarship will next be offered for Semester 2 2027, with applications opening 15 May 2027.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-accommodation",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-20",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

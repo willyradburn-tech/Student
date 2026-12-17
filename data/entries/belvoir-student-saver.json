@@ -62,10 +62,10 @@
     "nsw"
   ],
   "open_questions": [
-    "2026-12-06 gone: Ticket prices page returned 404 twice.",
     "2026-12-08 gone: Ticket prices page returned 404 twice.",
     "2026-12-10 gone: 404 twice on the ticket-prices URL. Page says: \"Unfortunately, the requested page does not exist.\"",
     "2026-12-13 gone: Source URL returned 404 twice; ticket prices page no longer exists.",
-    "2026-12-15 gone: Page returns 404 twice."
+    "2026-12-15 gone: Page returns 404 twice.",
+    "2026-12-17 gone: Page returns 404 twice."
   ]
 }

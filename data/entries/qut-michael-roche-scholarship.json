@@ -28,7 +28,7 @@
     "label": "QUT: Michael Roche Scholarship terms and conditions"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -54,6 +54,12 @@
     {
       "claim": "Domestic research student",
       "quote": "Must be a domestic research student at QUT",
+      "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0007/1580065/michael-roche-scholarship-terms-and-conditions.pdf",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-17",
+      "quote": "The Scholarship is valued at $20,000 for a maximum of one (1) year.",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0007/1580065/michael-roche-scholarship-terms-and-conditions.pdf",
       "page_date": null
     }

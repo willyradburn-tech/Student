@@ -31,7 +31,7 @@
     "label": "RMIT: Career Success WIL Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -68,11 +68,18 @@
       "quote": "The value of the Career Success WIL Grant is $1,000, paid after the completion of the WIL placement.",
       "url": "https://www.rmit.edu.au/scholarships/coursework/careersuccess-wilgrant",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-17",
+      "quote": "The next round of this grant is still being confirmed.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/careersuccess-wilgrant",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "rmit",
   "states": [
     "vic"
-  ]
+  ],
+  "closes": "closed"
 }

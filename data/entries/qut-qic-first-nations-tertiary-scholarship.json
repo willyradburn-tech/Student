@@ -33,7 +33,7 @@
     "label": "QUT: QIC First Nations Tertiary Scholarship terms"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -74,6 +74,12 @@
     {
       "claim": "Citizen or PR",
       "quote": "Must be an Australian citizen OR an Australian permanent resident.",
+      "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0004/1531705/qic-first-nations-tertiary-scholarship-terms-conditions.pdf",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-17",
+      "quote": "Payments are made twice yearly ($5,000 per teaching period)",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0004/1531705/qic-first-nations-tertiary-scholarship-terms-conditions.pdf",
       "page_date": null
     }

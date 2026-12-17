@@ -31,7 +31,7 @@
     "label": "QUT: Oodgeroo Noonuccal Scholarship terms"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -61,6 +61,12 @@
     {
       "claim": "Must be ATSI",
       "quote": "Must be an Aboriginal and/or Torres Strait Islander Person as defined",
+      "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0006/1407624/oodgeroo-noonuccal-undergraduate-and-postgraduate-scholarship-terms-and-conditions.pdf",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-17",
+      "quote": "a merit scholarship valued at $7,500 for the undergraduate students, and $10,000 for the postgraduate students.",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0006/1407624/oodgeroo-noonuccal-undergraduate-and-postgraduate-scholarship-terms-and-conditions.pdf",
       "page_date": null
     }

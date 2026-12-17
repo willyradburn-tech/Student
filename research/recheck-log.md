@@ -206,3 +206,26 @@ Needs a person:
 - queensland-theatre-35-and-under (changed): URL now serves the 2025 season ticket page (season-2025), not a current offer page; concession and 35 & Under still described but for the 2025 season only. https://queenslandtheatre.com.au/season-tickets-1
 - qut-asylum-seeker-tuition-fee-scholarship (changed): Entry says $2,100 (2024 terms); page now says $4,200 per year plus full tuition waiver, citizenship International, extra visa types (786, 449). Applications close 11 Jan 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
 - qut-indigenous-australian-accommodation-scholarship (changed): Entry quotes the 2024 package worth $31,100; page now offers up to $10,000 in three payments. Applications close 22 March 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program
+
+## 2026-12-17
+25 checked: 3 confirmed, 3 closed, 6 changed, 13 gone, 0 blocked.
+Needs a person:
+- student-start-up-loan (gone): Page returns 404 on two fetches; the news item is no longer available. https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Redirects to adelaide.edu.au, which returns 404 twice. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Redirects to adelaide.edu.au, which returns 404 twice. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- belvoir-student-saver (gone): Page returns 404 twice. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- mq-education-costs-scholarship (gone): Page returns 404 twice. https://www.mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-education-costs-scholarship
+- mq-higher-study-scholarship (gone): Page returns 404 twice. https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-university-higher-study-scholarship-full-time-rate
+- mq-regional-remote-support-scholarship (gone): Page returns 404 twice. https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-regional-and-remote-support-scholarship
+- mtc-concession-rush (gone): Redirects to an MTC learning-programs URL that returns 404 twice. https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- mtc-under-30 (gone): Redirects to an MTC learning-programs URL that returns 404 twice. https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- museums-victoria-immigration-museum-free-student-entry (gone): Page returns 404 twice. https://museumsvictoria.com.au/immigrationmuseum/visiting/admission-prices
+- museums-victoria-melbourne-museum-free-student-entry (gone): Page returns 404 twice. https://museumsvictoria.com.au/melbournemuseum/visiting/admission-prices
+- museums-victoria-scienceworks-free-student-entry (gone): Page returns 404 twice. https://museumsvictoria.com.au/scienceworks/visiting/admission-prices
+- qso-student-tickets (gone): Page returns 404 twice. https://qso.com.au/events/2025/for-students
+- griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Value now shown as 'from $10,000' (entry says 'up to'); the 7 Dec 2026 apply-by date has passed. https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
+- malaysia-airlines-mhexplorer (changed): Page says up to 15% off flights; entry says up to 30%. https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html
+- nt-free-public-buses (changed): Free only until 24 January 2027; from 25 January a $1 fare applies, including for university and TAFE students. https://nt.gov.au/driving/public-transport-cycling/public-buses/fares
+- queensland-theatre-35-and-under (changed): URL now redirects to the 2025 season ticket page, not a current offer. https://queenslandtheatre.com.au/season-tickets-1
+- qut-asylum-seeker-tuition-fee-scholarship (changed): Page says $4,200 a year (two payments of $2,100), citizenship International, extra visa types; applications close 11 January 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
+- qut-indigenous-australian-accommodation-scholarship (changed): Now up to $10,000 in three payments, not the 2024 $31,100 package; applications close 22 March 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program

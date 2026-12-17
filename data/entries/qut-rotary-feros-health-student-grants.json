@@ -31,7 +31,7 @@
     "label": "QUT: Rotary Feros Health Student Grants"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -82,11 +82,18 @@
       "quote": "Must be studying at QUT full-time,",
       "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0011/1253756/rotary-feros-health-grant-terms-conditions.pdf",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-17",
+      "quote": "Applications for 2026 have closed. Application dates for the 2027 round are still to be confirmed.",
+      "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/rotary-feros-health-grants",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "qut",
   "states": [
     "qld"
-  ]
+  ],
+  "closes": "closed"
 }
