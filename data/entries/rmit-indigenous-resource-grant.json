@@ -32,7 +32,7 @@
     "label": "RMIT: Indigenous Resource Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-20",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,11 +63,18 @@
       "quote": "Unpaid WIL placement assistance of up to $3,000",
       "url": "https://rmit.edu.au/students/careers-opportunities/scholarships/coursework/indigenous-resource-grant",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-20",
+      "quote": "Applications are now closed.",
+      "url": "https://rmit.edu.au/students/careers-opportunities/scholarships/coursework/indigenous-resource-grant",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "rmit",
   "states": [
     "vic"
-  ]
+  ],
+  "closes": "closed"
 }

@@ -28,7 +28,7 @@
     "label": "RMIT: Inder Kaur Resilience Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-20",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,10 +63,16 @@
       "quote": "Up to $8,000 per annum for full-time enrolled students, for up to five years",
       "url": "https://www.rmit.edu.au/scholarships/coursework/inder-kaur-resilience",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-20",
+      "quote": "Applications are now closed for 2027.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/inder-kaur-resilience",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-20",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

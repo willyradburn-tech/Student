@@ -33,7 +33,7 @@
     "label": "RMIT: Equity Notebook Grant"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-20",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -67,10 +67,16 @@
       "quote": "Applications for Semester 1 2027 close 2:00pm Tuesday 20 October 2026.",
       "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-notebook",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-20",
+      "quote": "Applications are now closed.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-notebook",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-20",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

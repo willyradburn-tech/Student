@@ -229,3 +229,26 @@ Needs a person:
 - queensland-theatre-35-and-under (changed): URL now redirects to the 2025 season ticket page, not a current offer. https://queenslandtheatre.com.au/season-tickets-1
 - qut-asylum-seeker-tuition-fee-scholarship (changed): Page says $4,200 a year (two payments of $2,100), citizenship International, extra visa types; applications close 11 January 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
 - qut-indigenous-australian-accommodation-scholarship (changed): Now up to $10,000 in three payments, not the 2024 $31,100 package; applications close 22 March 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program
+
+## 2026-12-20
+25 checked: 1 confirmed, 5 closed, 6 changed, 13 gone, 0 blocked.
+Needs a person:
+- student-start-up-loan (gone):  https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone):  https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone):  https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- belvoir-student-saver (gone):  https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Page now says cash 'from $10,000' (was 'up to $10,000'); closing date shown was 7 Dec 2026 (passed). https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
+- malaysia-airlines-mhexplorer (changed): Page now says up to 15% off flights (entry says up to 30%). https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html
+- mq-education-costs-scholarship (gone):  https://www.mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-education-costs-scholarship
+- mq-higher-study-scholarship (gone):  https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-university-higher-study-scholarship-full-time-rate
+- mq-regional-remote-support-scholarship (gone):  https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-regional-and-remote-support-scholarship
+- mtc-concession-rush (gone):  https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- mtc-under-30 (gone):  https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- museums-victoria-immigration-museum-free-student-entry (gone):  https://museumsvictoria.com.au/immigrationmuseum/visiting/admission-prices
+- museums-victoria-melbourne-museum-free-student-entry (gone):  https://museumsvictoria.com.au/melbournemuseum/visiting/admission-prices
+- museums-victoria-scienceworks-free-student-entry (gone):  https://museumsvictoria.com.au/scienceworks/visiting/admission-prices
+- nt-free-public-buses (changed): Buses free only until last services on 24 Jan 2027; $1 fare returns 25 Jan 2027 and university and TAFE students will pay $1. https://nt.gov.au/driving/public-transport-cycling/public-buses/fares
+- qso-student-tickets (gone):  https://qso.com.au/events/2025/for-students
+- queensland-theatre-35-and-under (changed): Page is the 2025 Season page; concession and 35 & Under still described but no current-season confirmation. https://queenslandtheatre.com.au/season-tickets-1
+- qut-asylum-seeker-tuition-fee-scholarship (changed): Now 2027 terms: Equity Scholarship $4,200 a year in two instalments of $2,100; applications close 11 Jan 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
+- qut-indigenous-australian-accommodation-scholarship (changed): Page now shows 2027 round with different payment structure ($2,000 plus $8,000 payments); no $31,100 accommodation package found. Applications close 22 Mar 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program

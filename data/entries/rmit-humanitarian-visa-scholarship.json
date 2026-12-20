@@ -28,7 +28,7 @@
     "label": "RMIT: Humanitarian Visa Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-20",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -55,10 +55,16 @@
       "quote": "hold a current Australian Permanent Humanitarian Visa (PHV) and not hold Australian citizenship",
       "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-humanitarian",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-20",
+      "quote": "Applications are now closed.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-humanitarian",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-20",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

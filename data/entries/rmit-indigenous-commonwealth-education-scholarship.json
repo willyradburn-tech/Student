@@ -30,7 +30,7 @@
     "label": "RMIT: Indigenous Commonwealth Education Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-20",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -64,10 +64,16 @@
       "quote": "Up to $7,000 per year ($3,500 per semester) for full-time enrolled students (for the standard duration of program)",
       "url": "https://www.rmit.edu.au/scholarships/coursework/ices",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-20",
+      "quote": "Applications are now closed.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/ices",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-20",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

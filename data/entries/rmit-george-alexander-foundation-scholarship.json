@@ -30,7 +30,7 @@
     "label": "RMIT: George Alexander Foundation Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-20",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -78,6 +78,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications for Semester 1 2027 close 11:59pm Sunday 31 January 2027.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/gaf-scholarship",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-20",
+      "quote": "This scholarship provides up to $10,000 per year for up to three years.",
       "url": "https://www.rmit.edu.au/scholarships/coursework/gaf-scholarship",
       "page_date": null
     }
