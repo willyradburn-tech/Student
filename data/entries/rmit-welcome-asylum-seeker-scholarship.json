@@ -29,7 +29,7 @@
     "label": "RMIT: Welcome Asylum Seeker Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-22",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -61,10 +61,16 @@
       "quote": "Applications for Semester 1 2027 close 11:59pm Wednesday 9 December 2026. No late applications will be accepted.",
       "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-welcome",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-22",
+      "quote": "This scholarship will next be offered for Semester 1 2028, with applications opening August 2027.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/rmit-welcome",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-12-09",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

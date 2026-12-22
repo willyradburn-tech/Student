@@ -31,7 +31,7 @@
     "label": "RMIT: Sam and Nina Narodowski Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-22",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -69,10 +69,16 @@
       "quote": "be born overseas, recently migrated to Australia and from a non-English speaking background",
       "url": "https://www.rmit.edu.au/scholarships/coursework/sam-nina-narodowski",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-22",
+      "quote": "This scholarship will next be offered for Semester 1 2028, with applications opening August 2027.",
+      "url": "https://www.rmit.edu.au/scholarships/coursework/sam-nina-narodowski",
+      "page_date": null
     }
   ],
   "cap": "maybe",
-  "closes": "2026-10-20",
+  "closes": "closed",
   "institution": "rmit",
   "states": [
     "vic"

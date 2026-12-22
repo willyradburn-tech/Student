@@ -33,7 +33,7 @@
     "label": "SA.GOV.AU: Cost of living concessions"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-22",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -84,6 +84,12 @@
     {
       "claim": "Eligible card",
       "quote": "Low Income Health Care Card",
+      "url": "https://www.sa.gov.au/topics/care-and-support/concessions/household-concessions/cost-of-living-concessions",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-22",
+      "quote": "$270.60 for the 2026-27 financial year.",
       "url": "https://www.sa.gov.au/topics/care-and-support/concessions/household-concessions/cost-of-living-concessions",
       "page_date": null
     }
