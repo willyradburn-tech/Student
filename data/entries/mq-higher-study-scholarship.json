@@ -75,10 +75,10 @@
     "nsw"
   ],
   "open_questions": [
-    "2026-12-13 gone: Source URL returned 404 twice; Macquarie 'page not found'.",
     "2026-12-15 gone: Page returns 404 twice.",
     "2026-12-17 gone: Page returns 404 twice.",
     "2026-12-20 gone: ",
-    "2026-12-22 gone: mq.edu.au page returned 404 Page not found."
+    "2026-12-22 gone: mq.edu.au page returned 404 Page not found.",
+    "2026-12-24 gone: Page returns 404. Page says: \"The page you are looking for isn't available.\""
   ]
 }

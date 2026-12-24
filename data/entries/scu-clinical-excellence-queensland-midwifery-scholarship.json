@@ -28,7 +28,7 @@
     "url": "https://www.scu.edu.au/scholarships/clinical-excellence-queensland-midwifery-scholarship/",
     "label": "Southern Cross University: Clinical Excellence Queensland Midwifery Scholarship"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -80,5 +80,8 @@
   "states": [
     "qld",
     "nsw"
+  ],
+  "open_questions": [
+    "2026-12-24 changed: Value $5,000 and close date 14 Feb 2027 unchanged, but eligibility now also requires demonstrated financial hardship. Page says: \"demonstrated to be experiencing financial hardship\""
   ]
 }

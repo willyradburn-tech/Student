@@ -31,7 +31,7 @@
     "label": "Southern Cross University: Birthing on Country Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-24",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -74,6 +74,12 @@
     {
       "claim": "Eligibility",
       "quote": "Applicants must identify as an Aboriginal person and/or Torres Strait Islander person.",
+      "url": "https://www.scu.edu.au/scholarships/birthing-on-country-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-24",
+      "quote": "we are offering two Honours Scholarships, each valued at $10,000, to support two Aboriginal and/or Torres Strait Islander health graduates",
       "url": "https://www.scu.edu.au/scholarships/birthing-on-country-scholarship/",
       "page_date": null
     }

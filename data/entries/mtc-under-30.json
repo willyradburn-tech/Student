@@ -61,10 +61,10 @@
     "vic"
   ],
   "open_questions": [
-    "2026-12-13 gone: Source URL returned 404 twice; MTC ticket prices and discounts page no longer exists.",
     "2026-12-15 gone: Page redirects to an MTC learning-programs URL that returns 404 twice.",
     "2026-12-17 gone: Redirects to an MTC learning-programs URL that returns 404 twice.",
     "2026-12-20 gone: ",
-    "2026-12-22 gone: Redirected to mtc.com.au/education/learning-programs/ticket-prices-and-discounts, which returned 404 Page not found."
+    "2026-12-22 gone: Redirected to mtc.com.au/education/learning-programs/ticket-prices-and-discounts, which returned 404 Page not found.",
+    "2026-12-24 gone: Page redirects to a 404 under /education/learning-programs. Page says: \"Sorry, it seems you were trying to access a page that doesn't exist.\""
   ]
 }

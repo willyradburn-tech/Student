@@ -30,7 +30,7 @@
     "label": "Southern Cross University: Birthing on Country Placement Bursary"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-24",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -68,6 +68,12 @@
     {
       "claim": "Eligibility",
       "quote": "Applicants must identify as an Aboriginal person and/or Torres Strait Islander person.",
+      "url": "https://www.scu.edu.au/scholarships/birthing-on-country-placement-bursary/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-24",
+      "quote": "You can receive a competitive bursary of $2,500 per person to attend a placement in an Aboriginal Health Service and to experience community-based healthcare.",
       "url": "https://www.scu.edu.au/scholarships/birthing-on-country-placement-bursary/",
       "page_date": null
     }

@@ -30,7 +30,7 @@
     "url": "https://www.scu.edu.au/scholarships/business-and-professional-women-wendy-martin-education-encouragement-award/",
     "label": "Southern Cross University: BPW Wendy Martin Education Encouragement Award"
   },
-  "status": "verified",
+  "status": "rechecking",
   "verified": "2026-10-14",
   "cadence": "high",
   "review": "approved",
@@ -73,5 +73,8 @@
   "institution": "scu",
   "states": [
     "nsw"
+  ],
+  "open_questions": [
+    "2026-12-24 changed: Value $1,000 and close date 2027-02-14 unchanged, but eligibility now also requires living between Grafton and Nambucca and west to Dorrigo, and facing a challenge impacting studies. Page says: \"Reside between Grafton and Nambucca and west to Dorrigo\""
   ]
 }

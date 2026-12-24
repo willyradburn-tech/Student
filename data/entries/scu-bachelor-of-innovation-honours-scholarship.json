@@ -29,7 +29,7 @@
     "label": "Southern Cross University: Bachelor of Innovation with Honours Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-24",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -59,6 +59,12 @@
     },
     {
       "claim": "Closing date",
+      "quote": "Applications close 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/bachelor-of-innovation-with-honours-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-24",
       "quote": "Applications close 14 February 2027.",
       "url": "https://www.scu.edu.au/scholarships/bachelor-of-innovation-with-honours-scholarship/",
       "page_date": null
