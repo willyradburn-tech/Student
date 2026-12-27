@@ -301,3 +301,26 @@ Needs a person:
 - scu-bpw-maude-spielvogel-scholarship (changed): Value $1,500 and close date 2027-02-14 unchanged, but eligibility now also requires living between Grafton and Nambucca and west to Dorrigo, and facing a challenge impacting studies. https://www.scu.edu.au/scholarships/business-and-professional-women-maude-spielvogel-scholarship/
 - scu-bpw-wendy-martin-education-award (changed): Value $1,000 and close date 2027-02-14 unchanged, but eligibility now also requires living between Grafton and Nambucca and west to Dorrigo, and facing a challenge impacting studies. https://www.scu.edu.au/scholarships/business-and-professional-women-wendy-martin-education-encouragement-award/
 - scu-clinical-excellence-queensland-midwifery-scholarship (changed): Value $5,000 and close date 14 Feb 2027 unchanged, but eligibility now also requires demonstrated financial hardship. https://www.scu.edu.au/scholarships/clinical-excellence-queensland-midwifery-scholarship/
+
+## 2026-12-27
+25 checked: 6 confirmed, 0 closed, 6 changed, 13 gone, 0 blocked.
+Needs a person:
+- student-start-up-loan (gone): Official page returned 404 on two fetches (Services Australia SSL July-December 2026 page; likely moved) https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Official page returned 404 on two fetches (redirects to adelaide.edu.au, still 404) https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Official page returned 404 on two fetches (redirects to adelaide.edu.au, still 404) https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- belvoir-student-saver (gone): Official page returned 404 on two fetches https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Page now says cash 'from $10,000' (entry says up to $10,000); closing date shown as Monday 7 December 2026, 4pm (passed) https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
+- malaysia-airlines-mhexplorer (changed): Page loads but the 30% off figure was not found in the page text; only age range 13 to 26 confirmed https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html
+- mq-education-costs-scholarship (gone): Official page returned 404 on two fetches https://www.mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-education-costs-scholarship
+- mq-higher-study-scholarship (gone): Official page returned 404 on two fetches https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-university-higher-study-scholarship-full-time-rate
+- mq-regional-remote-support-scholarship (gone): Official page returned 404 on two fetches https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-regional-and-remote-support-scholarship
+- mtc-concession-rush (gone): Official page returned 404 on two fetches (redirects to /education/learning-programs/ticket-prices-and-discounts, still 404) https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- mtc-under-30 (gone): Official page returned 404 on two fetches (redirects to /education/learning-programs/ticket-prices-and-discounts, still 404) https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- museums-victoria-immigration-museum-free-student-entry (gone): Official page returned 404 on two fetches https://museumsvictoria.com.au/immigrationmuseum/visiting/admission-prices
+- museums-victoria-melbourne-museum-free-student-entry (gone): Official page returned 404 on two fetches https://museumsvictoria.com.au/melbournemuseum/visiting/admission-prices
+- museums-victoria-scienceworks-free-student-entry (gone): Official page returned 404 on two fetches https://museumsvictoria.com.au/scienceworks/visiting/admission-prices
+- nt-free-public-buses (changed): Free buses end after last services on 24 January 2027; fares return 25 January 2027 https://nt.gov.au/driving/public-transport-cycling/public-buses/fares
+- qso-student-tickets (gone): Official page returned 404 on two fetches https://qso.com.au/events/2025/for-students
+- queensland-theatre-35-and-under (changed): Page is headed 2025 Season; 35 & Under and full-time student concession still listed but page looks out of date https://queenslandtheatre.com.au/season-tickets-1
+- qut-asylum-seeker-tuition-fee-scholarship (changed): Now Semester 1 2027 round (closes 11 Jan 2027); Equity Scholarship $4,200 each year (entry says $2,100, 2024 terms); eligible visas listed differ https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
+- qut-indigenous-australian-accommodation-scholarship (changed): Page now describes a scholarship up to $10,000 in three payments (not a $31,100 accommodation package); applications close 22 March 2027 https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program

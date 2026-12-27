@@ -32,7 +32,7 @@
     "label": "Southern Cross University: Commonwealth Indigenous Scholarships"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-27",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -74,6 +74,12 @@
     {
       "claim": "Closing date",
       "quote": "Term 1, 2027 applications close March 9, 2027",
+      "url": "https://www.scu.edu.au/scholarships/commonwealth-indigenous-scholarships/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-27",
+      "quote": "Total of 20 offered in 2025 Commonwealth Indigenous Accommodation Scholarships Annual Full Time Value = $8,000 per year for three years or $24,000",
       "url": "https://www.scu.edu.au/scholarships/commonwealth-indigenous-scholarships/",
       "page_date": null
     }

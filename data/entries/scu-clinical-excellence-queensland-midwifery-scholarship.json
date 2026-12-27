@@ -28,8 +28,8 @@
     "url": "https://www.scu.edu.au/scholarships/clinical-excellence-queensland-midwifery-scholarship/",
     "label": "Southern Cross University: Clinical Excellence Queensland Midwifery Scholarship"
   },
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-27",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -70,6 +70,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications close on 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/clinical-excellence-queensland-midwifery-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-27",
+      "quote": "$5,000 for one year per student",
       "url": "https://www.scu.edu.au/scholarships/clinical-excellence-queensland-midwifery-scholarship/",
       "page_date": null
     }

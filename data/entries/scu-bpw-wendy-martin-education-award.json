@@ -30,8 +30,8 @@
     "url": "https://www.scu.edu.au/scholarships/business-and-professional-women-wendy-martin-education-encouragement-award/",
     "label": "Southern Cross University: BPW Wendy Martin Education Encouragement Award"
   },
-  "status": "rechecking",
-  "verified": "2026-10-14",
+  "status": "verified",
+  "verified": "2026-12-27",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -63,6 +63,12 @@
     },
     {
       "claim": "Closing date",
+      "quote": "Applications close 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/business-and-professional-women-wendy-martin-education-encouragement-award/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-27",
       "quote": "Applications close 14 February 2027.",
       "url": "https://www.scu.edu.au/scholarships/business-and-professional-women-wendy-martin-education-encouragement-award/",
       "page_date": null
