@@ -29,7 +29,7 @@
     "label": "Southern Cross University: Father Lou Molloy (Marist) Woodlawn Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -60,6 +60,12 @@
     {
       "claim": "Eligibility",
       "quote": "Student must be commencing an undergraduate degree at Southern Cross University.",
+      "url": "https://www.scu.edu.au/scholarships/father-lou-molloy-marist-woodlawn-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-29",
+      "quote": "Value: 5,000 for one year",
       "url": "https://www.scu.edu.au/scholarships/father-lou-molloy-marist-woodlawn-scholarship/",
       "page_date": null
     }

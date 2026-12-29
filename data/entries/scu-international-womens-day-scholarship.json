@@ -31,7 +31,7 @@
     "label": "Southern Cross University: International Women's Day Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-29",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -64,6 +64,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications close on 31 January 2027.",
+      "url": "https://www.scu.edu.au/scholarships/international-womens-day-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-29",
+      "quote": "$5,000 for one year",
       "url": "https://www.scu.edu.au/scholarships/international-womens-day-scholarship/",
       "page_date": null
     }

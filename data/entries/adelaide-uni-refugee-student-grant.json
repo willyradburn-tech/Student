@@ -86,10 +86,10 @@
     "sa"
   ],
   "open_questions": [
-    "2026-12-17 gone: Redirects to adelaide.edu.au, which returns 404 twice.",
     "2026-12-20 gone: ",
     "2026-12-22 gone: Redirected to adelaide.edu.au and returned 404 Page not found.",
     "2026-12-24 gone: Page returns 404 after redirect to adelaide.edu.au; URL moved or removed. Page says: \"Sorry, we can't find that page.\"",
-    "2026-12-27 gone: Official page returned 404 on two fetches (redirects to adelaide.edu.au, still 404)"
+    "2026-12-27 gone: Official page returned 404 on two fetches (redirects to adelaide.edu.au, still 404)",
+    "2026-12-29 gone: Page redirected to adelaide.edu.au and returned 404 Page not found."
   ]
 }

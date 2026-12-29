@@ -324,3 +324,26 @@ Needs a person:
 - queensland-theatre-35-and-under (changed): Page is headed 2025 Season; 35 & Under and full-time student concession still listed but page looks out of date https://queenslandtheatre.com.au/season-tickets-1
 - qut-asylum-seeker-tuition-fee-scholarship (changed): Now Semester 1 2027 round (closes 11 Jan 2027); Equity Scholarship $4,200 each year (entry says $2,100, 2024 terms); eligible visas listed differ https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
 - qut-indigenous-australian-accommodation-scholarship (changed): Page now describes a scholarship up to $10,000 in three payments (not a $31,100 accommodation package); applications close 22 March 2027 https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program
+
+## 2026-12-29
+25 checked: 6 confirmed, 0 closed, 6 changed, 13 gone, 0 blocked.
+Needs a person:
+- student-start-up-loan (gone): Page returned 404: "We can't find this news item. The news item you're looking for is no longer available." https://www.servicesaustralia.gov.au/student-start-up-loan-ssl-applications-are-now-open-for-july-december-2026
+- adelaide-uni-refugee-student-grant (gone): Page redirected to adelaide.edu.au and returned 404 Page not found. https://adelaideuni.edu.au/study/scholarships/refugee-student-grant
+- adelaide-uni-susan-seymour-student-grant (gone): Page redirected to adelaide.edu.au and returned 404 Page not found. https://adelaideuni.edu.au/study/scholarships/susan-seymour-student-grant
+- belvoir-student-saver (gone): Page returned 404 Page not found. https://belvoir.com.au/visiting-belvoir/ticket-prices/
+- griffith-vice-chancellors-academic-achievement-scholarship-continuing (changed): Value now reads 'from $10,000' (was 'up to $10,000'); applications closed Monday 7 December 2026, 4pm. https://www.griffith.edu.au/scholarships/scholarship-listings/vice-chancellors-academic-achievement-scholarship-for-continuing-students
+- malaysia-airlines-mhexplorer (changed): Discount now stated as up to 15% off flights (entry says up to 30%). https://www.malaysiaairlines.com/au/en/other-offerings/mhexplorer.html
+- mq-education-costs-scholarship (gone): Page returned 404 Page not found. https://www.mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-education-costs-scholarship
+- mq-higher-study-scholarship (gone): Page returned 404 Page not found. https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-university-higher-study-scholarship-full-time-rate
+- mq-regional-remote-support-scholarship (gone): Page returned 404 Page not found. https://mq.edu.au/study/admissions-and-entry/scholarships/domestic/macquarie-regional-and-remote-support-scholarship
+- mtc-concession-rush (gone): Page redirected to an MTC education URL and returned 404 Page not found. https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- mtc-under-30 (gone): Page redirected to an MTC education URL and returned 404 Page not found. https://www.mtc.com.au/plays-and-tickets/ticket-information/ticket-prices-and-discounts/
+- museums-victoria-immigration-museum-free-student-entry (gone): Page returned 404 error. https://museumsvictoria.com.au/immigrationmuseum/visiting/admission-prices
+- museums-victoria-melbourne-museum-free-student-entry (gone): Page returned 404 error. https://museumsvictoria.com.au/melbournemuseum/visiting/admission-prices
+- museums-victoria-scienceworks-free-student-entry (gone): Page returned 404 error. https://museumsvictoria.com.au/scienceworks/visiting/admission-prices
+- nt-free-public-buses (changed): Free buses end after last services on 24 January 2027; from 25 January 2027 a $1 fare for 3 hours applies, and university and TAFE students pay $1. https://nt.gov.au/driving/public-transport-cycling/public-buses/fares
+- qso-student-tickets (gone): Page returned 404 Page Not Found. https://qso.com.au/events/2025/for-students
+- queensland-theatre-35-and-under (changed): URL now redirects to the 2025 Season season-ticket page (a past season); concession and 35 & Under terms are described only for 2025 season tickets. https://queenslandtheatre.com.au/season-tickets-1
+- qut-asylum-seeker-tuition-fee-scholarship (changed): Equity Scholarship is now $4,200 each year, paid in two instalments of $2,100 (entry says $2,100 under 2024 terms). Applications close 11 January 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-asylum-seeker-tuition-fee-scholarship
+- qut-indigenous-australian-accommodation-scholarship (changed): Now up to $10,000 in three payments ($2,000, $3,000, $5,000) (entry says $31,100 accommodation package); applications close 22 March 2027. https://www.qut.edu.au/study/fees-and-scholarships/scholarships/qut-indigenous-australian-accommodation-program
