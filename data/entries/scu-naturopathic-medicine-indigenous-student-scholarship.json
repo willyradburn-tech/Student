@@ -30,7 +30,7 @@
     "label": "Southern Cross University: Naturopathic Medicine Indigenous Student Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-31",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -66,6 +66,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications for this scholarship are open until Friday 18 December 2026.",
+      "url": "https://www.scu.edu.au/scholarships/naturopathic-medicine-indigenous-student-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-31",
+      "quote": "Scholarship funding is to be used to support an Indigenous student throughout their degree, and the successful recipient can receive funding up to $2,500.",
       "url": "https://www.scu.edu.au/scholarships/naturopathic-medicine-indigenous-student-scholarship/",
       "page_date": null
     }

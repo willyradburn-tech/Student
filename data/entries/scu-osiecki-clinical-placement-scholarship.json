@@ -32,7 +32,7 @@
     "label": "Southern Cross University: Osiecki Family Foundation Clinical Placement Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-31",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -73,11 +73,18 @@
       "quote": "The next round of scholarship applications will be open from 8 October to 13 November 2026.",
       "url": "https://www.scu.edu.au/scholarships/osiecki-family-foundation-clinical-placement-scholarship/",
       "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-31",
+      "quote": "Applications for this scholarship are now closed. 2027 dates will be released soon.",
+      "url": "https://www.scu.edu.au/scholarships/osiecki-family-foundation-clinical-placement-scholarship/",
+      "page_date": null
     }
   ],
   "cap": "maybe",
   "institution": "scu",
   "states": [
     "nsw"
-  ]
+  ],
+  "closes": "closed"
 }

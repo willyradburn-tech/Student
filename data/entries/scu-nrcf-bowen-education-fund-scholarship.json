@@ -33,7 +33,7 @@
     "label": "Southern Cross University: NRCF SCU Bowen Education Fund Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-31",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -64,6 +64,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications close 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/northern-rivers-community-foundation-scu-bowen-education-fund-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-31",
+      "quote": "$2,500 for one year",
       "url": "https://www.scu.edu.au/scholarships/northern-rivers-community-foundation-scu-bowen-education-fund-scholarship/",
       "page_date": null
     }

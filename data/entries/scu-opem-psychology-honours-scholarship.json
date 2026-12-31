@@ -28,7 +28,7 @@
     "label": "Southern Cross University: OPEM Psychology Honours Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-31",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -53,6 +53,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications close 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/opem-psychology-honours-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-31",
+      "quote": "Be enrolled full-time on-campus in their honours year of the Bachelor of Psychological Science with Honours program",
       "url": "https://www.scu.edu.au/scholarships/opem-psychology-honours-scholarship/",
       "page_date": null
     }

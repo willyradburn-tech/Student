@@ -29,7 +29,7 @@
     "label": "Southern Cross University: Our Kids Paediatric Healthcare Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-31",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -54,6 +54,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications close 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/our-kids-paediatric-healthcare-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-31",
+      "quote": "Be employed by Northern New South Wales Local Health District (NNSWLHD) and be currently working as a paediatric nurse, midwife, or allied health professional specialising in paediatric care.",
       "url": "https://www.scu.edu.au/scholarships/our-kids-paediatric-healthcare-scholarship/",
       "page_date": null
     }

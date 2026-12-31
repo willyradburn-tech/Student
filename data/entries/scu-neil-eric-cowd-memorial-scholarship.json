@@ -30,7 +30,7 @@
     "label": "Southern Cross University: Neil Eric Cowd Memorial Scholarship"
   },
   "status": "verified",
-  "verified": "2026-10-14",
+  "verified": "2026-12-31",
   "cadence": "high",
   "review": "approved",
   "match": {
@@ -72,6 +72,12 @@
     {
       "claim": "Closing date",
       "quote": "Applications close 14 February 2027.",
+      "url": "https://www.scu.edu.au/scholarships/neil-eric-cowd-memorial-scholarship/",
+      "page_date": null
+    },
+    {
+      "claim": "Recheck 2026-12-31",
+      "quote": "Paid as $5,000 a year for up to four years of full-time study (96 credit points a year)",
       "url": "https://www.scu.edu.au/scholarships/neil-eric-cowd-memorial-scholarship/",
       "page_date": null
     }
